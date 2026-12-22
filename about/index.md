@@ -6,7 +6,7 @@
 
 ## What does Sohan Mehta build?
 
-I build Flutter apps for Android and iPhone, including Mornivo, Pawse, LocaGo and NEPSE Calendar. I also contribute to team projects at Nomor LLC. The app directory identifies the stores and platforms confirmed for each project.
+I build full-stack software: mobile apps in Flutter for Android and iPhone, backends, web projects and AI agents. Most of my work happens through agentic AI and vibe coding, with AI agents handling a lot of the build and automation.
 
 ## How did he get started?
 
