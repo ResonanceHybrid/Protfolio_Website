@@ -35,7 +35,7 @@ Source of truth for the public app directory. Checked 2026-12-22 against public 
 | Watermelon Merge | `watermelon-merge` | Games | `com.fruitmerge.app` | [Google Play](https://play.google.com/store/apps/details?id=com.fruitmerge.app) · — | Live | Drop fruit into a basket and merge matching pieces to work toward a giant watermelon. | `D:/fluttercode/PersonalProjects/Fruit-Merge` | Watermelon Merge app, fruit drop puzzle, fruit fusion game |
 | Indian Bike Driving 3D Cheats | `indian-bike-reference` | Games | `com.indianbikes.indian_bikes_cheat_codes` | [Google Play](https://play.google.com/store/apps/details?id=com.indianbikes.indian_bikes_cheat_codes) · — | Live | Find and save built-in game codes by category in an unofficial companion for Indian Bikes Driving 3D. | Not found in scanned projects | Indian Bikes Driving 3D codes app, offline Indian Bikes reference |
 
-In This Town is a collaboration. The repository history credits Sohan alongside the other contributors. Its Android listing is under S2Labs II. Notes IOE was co-founded by Sandip Pandey and Sohan Mehta. [Notes IOE About page](https://cavestudy.com/about-us/)
+In This Town is a collaboration. The repository history credits Sohan alongside the other contributors. Its Android listing is under S2Labs II. Notes IOE was co-founded by Sandip Pandey and Sohan Mehta. (founders link removed from site by Sohan 2026-12-22)
 
 ## Hidden apps
 

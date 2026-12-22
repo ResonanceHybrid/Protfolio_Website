@@ -21,7 +21,6 @@ My code is on GitHub as ResonanceHybrid. The Android apps listed here are distri
 - [GitHub — ResonanceHybrid](https://github.com/ResonanceHybrid)
 - [S2Labs — Google Play](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - [S2Labs II — Google Play](https://play.google.com/store/apps/dev?id=7942164448079624094)
-- [Notes IOE — About the founders](https://cavestudy.com/about-us/)
 
 ## Contact
 
