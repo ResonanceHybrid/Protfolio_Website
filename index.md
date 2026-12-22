@@ -52,10 +52,6 @@
 - [More on Google Play · S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
 
 
-## Team projects I built on
-
-- MediHelp, Nomor Patro and Pet Pals — released Flutter team projects Sohan contributed to.
-
 ## Skills
 
 Sohan lists Flutter, Dart, AI agents, Firebase, CI/CD, HTML, CSS, Tailwind CSS, WordPress, BLoC, Shorebird, FlutterFlow, automation, VPS, Clerk, C/C++, Postman, Android, iOS and GitHub in his Skill Pit. His personal projects use Flutter and AI coding agents where they help the work.

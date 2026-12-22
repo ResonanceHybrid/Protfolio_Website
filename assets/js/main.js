@@ -1053,3 +1053,14 @@
         }
     }
 })();
+
+(function () {
+    // App strip: a second, hidden copy of the icons makes the CSS loop seamless.
+    const marquee = document.querySelector('.hub-marquee');
+    if (!marquee) return;
+    const copy = marquee.firstElementChild.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.querySelectorAll('a').forEach(a => { a.tabIndex = -1; });
+    marquee.append(copy);
+    marquee.classList.add('is-running');
+})();

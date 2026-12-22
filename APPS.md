@@ -56,6 +56,8 @@ The apps below have public store listings and Sohan-authored commits in the matc
 | Pet Pals | Games | `com.bubblesortpuzzle.game` | [Google Play](https://play.google.com/store/apps/details?id=com.bubblesortpuzzle.game) · [App Store](https://apps.apple.com/us/app/pet-pals-ball-sort-puzzle/id6790861893) | Public team contribution | A color sorting puzzle with animal companions. | `D:/fluttercode/PersonalProjects/ballssortpuzzle` |
 
 
+Team apps are listed here only; the home page "Team Projects I Built On" section was removed by Sohan on 2026-12-22.
+
 ## Skipped or pending attribution
 
 | Project or listing | Decision |
@@ -177,7 +179,7 @@ Re-checked 2026-12-22: the YouTube embeds found in some Play page HTML belong to
 
 ## Play store stats
 
-Checked 2026-12-22 on the public Google Play listings (`hl=en&gl=US`). Badges show only at 1K+. Play showed no star rating or review count for any app, so no page has `aggregateRating`. Hero total 117K+ is the sum of the lower bounds below.
+Checked 2026-12-22 on the public Google Play listings (`hl=en&gl=US`). Badges show only at 1K+. Play showed no star rating or review count for any app, so no page has `aggregateRating`. No download total is shown on the site.
 
 | App | Play downloads |
 | --- | --- |

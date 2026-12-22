@@ -1,10 +1,10 @@
 # Sohan Mehta
 
-> Sohan Mehta is a Nepal-based Flutter app developer. This site documents his published Android and iPhone apps, their features, privacy policies and store links, plus his team projects and development background.
+> Sohan Mehta is a Nepal-based Flutter app developer. This site documents his published Android and iPhone apps, their features, privacy policies and store links, plus his development background.
 
 ## Site overview
 
-- [Sohan Mehta](https://www.sohanmehta.com.np/): Featured apps, the categorized app shelf, team projects and contact.
+- [Sohan Mehta](https://www.sohanmehta.com.np/): Featured apps, app highlights and contact.
 - [Sohan Mehta Markdown](https://www.sohanmehta.com.np/index.md): Plain-text version of the same page.
 - [App directory](https://www.sohanmehta.com.np/apps/): All published apps grouped by purpose, plus upcoming projects.
 - [App directory Markdown](https://www.sohanmehta.com.np/apps/index.md): Plain-text version of the same page.
