@@ -1,0 +1,73 @@
+# Sohan Mehta
+
+> Sohan Mehta is a Nepal-based Flutter app developer. This site documents his published Android and iPhone apps, their features, privacy policies and store links, plus his client work and development background.
+
+## Site overview
+
+- [Sohan Mehta](https://www.sohanmehta.com.np/): The homepage, career timeline, app collection and contact.
+- [Sohan Mehta Markdown](https://www.sohanmehta.com.np/index.md): Plain-text version of the same page.
+- [App directory](https://www.sohanmehta.com.np/apps/): All published apps grouped by purpose, plus upcoming projects.
+- [App directory Markdown](https://www.sohanmehta.com.np/apps/index.md): Plain-text version of the same page.
+- [About Sohan Mehta](https://www.sohanmehta.com.np/about/): Background, skills and verified developer profiles.
+- [About Sohan Mehta Markdown](https://www.sohanmehta.com.np/about/index.md): Plain-text version of the same page.
+
+## Productivity & wellbeing
+
+- [Mornivo](https://www.sohanmehta.com.np/mornivo/): Snap a meal or describe it by voice or text. Mornivo estimates calories and macros for your food diary.
+- [Mornivo Markdown](https://www.sohanmehta.com.np/mornivo/index.md): Plain-text version of the same page.
+- [Pawse](https://www.sohanmehta.com.np/pawse/): Set limits on distracting apps and take a short breather with a cat before you open them.
+- [Pawse Markdown](https://www.sohanmehta.com.np/pawse/index.md): Plain-text version of the same page.
+- [Pomodify](https://www.sohanmehta.com.np/pomodify/): Set a focus timer, put on rain sounds or lo-fi, and see how much study time you put in.
+- [Pomodify Markdown](https://www.sohanmehta.com.np/pomodify/index.md): Plain-text version of the same page.
+- [Pip](https://www.sohanmehta.com.np/pip/): Scan packaged food to see its nutrition score and look up ingredients and additives in plain language.
+- [Pip Markdown](https://www.sohanmehta.com.np/pip/index.md): Plain-text version of the same page.
+
+## Faith
+
+- [Chat with Jesus](https://www.sohanmehta.com.np/chat-with-jesus/): Swipe through Scripture, read the KJV Bible offline and make time for prayer and reflection.
+- [Chat with Jesus Markdown](https://www.sohanmehta.com.np/chat-with-jesus/index.md): Plain-text version of the same page.
+
+## Finance & markets
+
+- [NEPSE Calendar](https://www.sohanmehta.com.np/nepse-calendar/): Follow Nepal’s IPOs, right shares and upcoming stock market dates in one calendar.
+- [NEPSE Calendar Markdown](https://www.sohanmehta.com.np/nepse-calendar/index.md): Plain-text version of the same page.
+- [MyJar](https://www.sohanmehta.com.np/myjar/): Give each savings goal a jar, log what you put away and watch your progress fill up.
+- [MyJar Markdown](https://www.sohanmehta.com.np/myjar/index.md): Plain-text version of the same page.
+
+## Education
+
+- [Notes IOE](https://www.sohanmehta.com.np/notes-ioe/): Find engineering notes, syllabuses and past questions for IOE courses in Nepal.
+- [Notes IOE Markdown](https://www.sohanmehta.com.np/notes-ioe/index.md): Plain-text version of the same page.
+
+## Travel
+
+- [LocaGo](https://www.sohanmehta.com.np/locago/): Work out where to board, change and get off around Kathmandu, Lalitpur and Bhaktapur.
+- [LocaGo Markdown](https://www.sohanmehta.com.np/locago/index.md): Plain-text version of the same page.
+
+## Utilities
+
+- [Kuccho Cleaner](https://www.sohanmehta.com.np/kuccho/): Swipe through photos, videos and screenshots, then review what you want to delete.
+- [Kuccho Cleaner Markdown](https://www.sohanmehta.com.np/kuccho/index.md): Plain-text version of the same page.
+- [SheetDoc](https://www.sohanmehta.com.np/sheetdoc/): Open spreadsheets, edit supported documents and convert files on your Android phone.
+- [SheetDoc Markdown](https://www.sohanmehta.com.np/sheetdoc/index.md): Plain-text version of the same page.
+- [Food Picker](https://www.sohanmehta.com.np/food-picker/): Spin a wheel of meal ideas when nobody can decide what to eat.
+- [Food Picker Markdown](https://www.sohanmehta.com.np/food-picker/index.md): Plain-text version of the same page.
+- [Perchies](https://www.sohanmehta.com.np/perchies/): Let tiny animated pets walk, climb and nap over your Android apps.
+- [Perchies Markdown](https://www.sohanmehta.com.np/perchies/index.md): Plain-text version of the same page.
+
+## Games
+
+- [Mini Arcade](https://www.sohanmehta.com.np/mini-arcade/): Pick up a quick arcade, puzzle or timing game, even without Wi-Fi.
+- [Mini Arcade Markdown](https://www.sohanmehta.com.np/mini-arcade/index.md): Plain-text version of the same page.
+- [Blade Strike](https://www.sohanmehta.com.np/blade-strike/): Time each tap to land a virtual blade in the open part of a spinning target.
+- [Blade Strike Markdown](https://www.sohanmehta.com.np/blade-strike/index.md): Plain-text version of the same page.
+- [In This Town](https://www.sohanmehta.com.np/in-this-town/): Explore a low-poly town, grow crops, drive around and get pulled into odd errands.
+- [In This Town Markdown](https://www.sohanmehta.com.np/in-this-town/index.md): Plain-text version of the same page.
+- [Scam Friend](https://www.sohanmehta.com.np/scam-friend/): Play through fictional calls and chaotic shifts in a satirical call-centre simulator.
+- [Scam Friend Markdown](https://www.sohanmehta.com.np/scam-friend/index.md): Plain-text version of the same page.
+
+## Optional
+
+- [Full text](https://www.sohanmehta.com.np/llms-full.txt): The homepage, app directory, biography and every app page combined in one file.
+- [Atom feed](https://www.sohanmehta.com.np/feed.xml): Updates to the published app profiles.
+- [Sitemap](https://www.sohanmehta.com.np/sitemap.xml): Canonical HTML pages and their modification dates.

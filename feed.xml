@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>https://www.sohanmehta.com.np/feed.xml</id>
+  <title>Sohan Mehta app profile updates</title>
+  <subtitle>App directory and product page updates from Sohan Mehta.</subtitle>
+  <updated>2026-12-22T00:00:00Z</updated>
+  <author><name>Sohan Mehta</name><uri>https://www.sohanmehta.com.np/</uri></author>
+  <link rel="self" type="application/atom+xml" href="https://www.sohanmehta.com.np/feed.xml" />
+  <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/apps/" />
+  <entry>
+    <id>https://www.sohanmehta.com.np/mornivo/</id>
+    <title>Mornivo app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/mornivo/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/mornivo/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Mornivo is an AI calorie counter for people who want to log meals and track calories or macros. It is available for Android and iOS, with a free Android download on Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/pawse/</id>
+    <title>Pawse app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/pawse/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/pawse/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Pawse is a screen time limiter and app blocker with a cat companion for people who want to cut down on distracting apps and doomscrolling. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/pomodify/</id>
+    <title>Pomodify app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/pomodify/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/pomodify/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Pomodify is a Pomodoro study timer with background sounds for students and anyone who studies in timed focus sessions. It is available for Android and iOS, with a free Android download on Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/pip/</id>
+    <title>Pip app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/pip/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/pip/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Pip is a food barcode scanner and ingredient checker for shoppers who want to understand packaged-food nutrition and ingredient labels. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/chat-with-jesus/</id>
+    <title>Chat with Jesus app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/chat-with-jesus/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/chat-with-jesus/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Chat with Jesus is a Bible reading and prayer app with Scripture-inspired AI chat for people who want to read the King James Version, pray and reflect. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/nepse-calendar/</id>
+    <title>NEPSE Calendar app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/nepse-calendar/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/nepse-calendar/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>NEPSE Calendar is a calendar for Nepal Stock Exchange events for people following Nepal’s public share offerings and stock market calendar. It is available for Android and iOS, with a free Android download on Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/myjar/</id>
+    <title>MyJar app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/myjar/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/myjar/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>MyJar is a savings goal tracker with virtual jars for people saving toward one or more spending or emergency goals. It is available for Android and iOS, with a free Android download on Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/notes-ioe/</id>
+    <title>Notes IOE app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/notes-ioe/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/notes-ioe/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Notes IOE is an engineering study app for students in Nepal’s Institute of Engineering network. It is available for Android and iOS, with a free Android download on Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/locago/</id>
+    <title>LocaGo app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/locago/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/locago/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>LocaGo is a Kathmandu Valley public transport guide for commuters and visitors who use public transport in the Kathmandu Valley. It is available for Android and iOS, with a free Android download on Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/kuccho/</id>
+    <title>Kuccho Cleaner app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/kuccho/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/kuccho/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Kuccho Cleaner is an offline photo and storage cleaner for people who want to clear space on their phones by reviewing local media. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/sheetdoc/</id>
+    <title>SheetDoc app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/sheetdoc/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/sheetdoc/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>SheetDoc is an offline document reader and editor for people who need to read or edit everyday files on their phone. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/food-picker/</id>
+    <title>Food Picker app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/food-picker/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/food-picker/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Food Picker is a random meal picker for people who want help choosing what to eat. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/perchies/</id>
+    <title>Perchies app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/perchies/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/perchies/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Perchies is a virtual screen pet app for people who want animated pets to keep them company on their phone. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/mini-arcade/</id>
+    <title>Mini Arcade app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/mini-arcade/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/mini-arcade/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Mini Arcade is a collection of 100 quick games for people who want short arcade and puzzle games they can play offline. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/blade-strike/</id>
+    <title>Blade Strike app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/blade-strike/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/blade-strike/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Blade Strike is a spinning target timing game for players who enjoy short reflex and timing challenges. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/in-this-town/</id>
+    <title>In This Town app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/in-this-town/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/in-this-town/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>In This Town is an open-world town adventure for players who like exploring a town, farming or playing mini games. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+  <entry>
+    <id>https://www.sohanmehta.com.np/scam-friend/</id>
+    <title>Scam Friend app profile</title>
+    <link rel="alternate" type="text/html" href="https://www.sohanmehta.com.np/scam-friend/" />
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/scam-friend/index.md" />
+    <updated>2026-12-22T00:00:00Z</updated>
+    <summary>Scam Friend is an offline comedy call-centre game for players who enjoy satirical simulations with scripted characters. It runs on Android and is free to download from Google Play.</summary>
+  </entry>
+</feed>

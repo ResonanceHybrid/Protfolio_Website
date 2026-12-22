@@ -1,0 +1,13 @@
+/* TEAM */
+Sohan Mehta
+Role: Flutter app developer and site owner
+Location: Nepal
+Site: https://www.sohanmehta.com.np/
+GitHub: https://github.com/ResonanceHybrid
+
+/* SITE */
+Last updated: 2026-12-22
+Language: English
+Built with: HTML, CSS, JavaScript
+App directory: https://www.sohanmehta.com.np/apps/
+About: https://www.sohanmehta.com.np/about/

@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>document.documentElement.classList.add('js');</script>
+
+    <title>LocaGo | Kathmandu bus routes, stops and fares</title>
+    <meta name="description" content="Work out where to board, change and get off around Kathmandu, Lalitpur and Bhaktapur.">
+    <meta name="author" content="Sohan Mehta">
+    <link rel="canonical" href="https://www.sohanmehta.com.np/locago/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sohan Mehta">
+    <meta property="og:title" content="LocaGo | Kathmandu bus routes, stops and fares">
+    <meta property="og:description" content="Work out where to board, change and get off around Kathmandu, Lalitpur and Bhaktapur.">
+    <meta property="og:url" content="https://www.sohanmehta.com.np/locago/">
+    <meta property="og:image" content="https://www.sohanmehta.com.np/assets/images/locago/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="LocaGo app icon and screenshot">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LocaGo | Kathmandu bus routes, stops and fares">
+    <meta name="twitter:description" content="Work out where to board, change and get off around Kathmandu, Lalitpur and Bhaktapur.">
+    <meta name="twitter:image" content="https://www.sohanmehta.com.np/assets/images/locago/share.jpg">
+    <meta name="twitter:image:alt" content="LocaGo app icon and screenshot">
+    <link rel="icon" href="/assets/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" sizes="180x180">
+
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": [
+                "SoftwareApplication",
+                "MobileApplication"
+            ],
+            "@id": "https://www.sohanmehta.com.np/locago/#app",
+            "name": "LocaGo",
+            "url": "https://www.sohanmehta.com.np/locago/",
+            "description": "LocaGo is a Kathmandu Valley public transport guide for commuters and visitors who use public transport in the Kathmandu Valley. It is available for Android and iOS, with a free Android download on Google Play.",
+            "operatingSystem": "Android and iOS",
+            "applicationCategory": "TravelApplication",
+            "downloadUrl": [
+                "https://play.google.com/store/apps/details?id=com.local.trial",
+                "https://apps.apple.com/us/app/locago-kathmandu-bus-route/id6757672393"
+            ],
+            "sameAs": [
+                "https://play.google.com/store/apps/details?id=com.local.trial",
+                "https://apps.apple.com/us/app/locago-kathmandu-bus-route/id6757672393"
+            ],
+            "image": "https://www.sohanmehta.com.np/assets/images/locago/icon.webp",
+            "screenshot": [
+                "https://www.sohanmehta.com.np/assets/images/locago/screen-1.webp",
+                "https://www.sohanmehta.com.np/assets/images/locago/screen-2.webp"
+            ],
+            "featureList": [
+                "Find a route",
+                "Get stop-by-stop directions",
+                "Check fares and nearby places"
+            ],
+            "offers": {
+                "@type": "Offer",
+                "description": "Free to download on Google Play",
+                "price": 0,
+                "priceCurrency": "USD",
+                "url": "https://play.google.com/store/apps/details?id=com.local.trial"
+            },
+            "dateModified": "2026-11-05",
+            "publisher": {
+                "@id": "https://www.sohanmehta.com.np/#s2labs"
+            },
+            "author": {
+                "@id": "https://www.sohanmehta.com.np/#sohan"
+            }
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.sohanmehta.com.np/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Apps",
+                    "item": "https://www.sohanmehta.com.np/apps/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "LocaGo",
+                    "item": "https://www.sohanmehta.com.np/locago/"
+                }
+            ]
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Is LocaGo free to download?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yes. The Android version is free to download on google play."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which places does LocaGo cover?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "LocaGo covers public transport in Kathmandu, Lalitpur and Bhaktapur."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Can I look up routes offline?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Download route data in advance to use it offline."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where can I download LocaGo?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "LocaGo is available on Google Play for Android and the App Store for iPhone."
+                    }
+                }
+            ],
+            "@id": "https://www.sohanmehta.com.np/locago/#faq",
+            "url": "https://www.sohanmehta.com.np/locago/#faq",
+            "dateModified": "2026-12-22"
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://www.sohanmehta.com.np/locago/#page",
+            "url": "https://www.sohanmehta.com.np/locago/",
+            "name": "LocaGo",
+            "dateModified": "2026-12-22",
+            "isPartOf": {
+                "@id": "https://www.sohanmehta.com.np/#website"
+            },
+            "mainEntity": {
+                "@id": "https://www.sohanmehta.com.np/locago/#app"
+            }
+        }
+    ]
+}
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Space+Grotesk:wght@400;500;600&family=Caveat:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/style.css?v=5">
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+
+    <link rel="alternate" type="text/markdown" href="https://www.sohanmehta.com.np/locago/index.md">
+    <link rel="alternate" type="application/atom+xml" title="Sohan Mehta app updates" href="https://www.sohanmehta.com.np/feed.xml">
+</head>
+
+<body>
+
+    <!-- custom cursor (desktop only) -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- scroll progress -->
+    <div class="progress" aria-hidden="true">
+        <div class="progress__bar" id="progress-bar"></div>
+    </div>
+
+    <header class="site-header" id="site-header">
+        <nav class="nav">
+            <a href="/" class="nav__logo" id="logo" aria-label="Home">sohan<span class="nav__caret">_</span></a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li><a href="/" class="nav__link">Home</a></li>
+                    <li><a href="/apps/" class="nav__link">Apps</a></li>
+                    <li><a href="#features" class="nav__link active">Features</a></li>
+                    <li><a href="#download" class="nav__link">Download</a></li>
+                    <li><a href="/#contact" class="nav__link nav__link--resume">Say hi</a></li>
+                </ul>
+            </div>
+
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    <span class="theme-toggle__icon">🌞</span>
+                </button>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-hero" id="top">
+
+            <svg class="doodle doodle--1" data-depth="18" viewBox="0 0 60 60" aria-hidden="true">
+                <circle cx="30" cy="30" r="24" fill="none" stroke="currentColor" stroke-width="3"
+                    stroke-dasharray="6 8" stroke-linecap="round" />
+            </svg>
+            <svg class="doodle doodle--3" data-depth="12" viewBox="0 0 50 50" aria-hidden="true">
+                <path d="M25 4 L30 19 L46 21 L33 30 L37 46 L25 36 L13 46 L17 30 L4 21 L20 19 Z" fill="currentColor" />
+            </svg>
+
+
+            <div class="page-hero__inner">
+                <div>
+                    <nav class="hub-breadcrumbs" aria-label="Breadcrumb">
+                    <a class="crumb" href="/">Home</a><span aria-hidden="true">/</span>
+                    <a class="crumb" href="/apps/">Apps</a><span aria-hidden="true">/</span>
+                    <span aria-current="page">LocaGo</span>
+                </nav>
+                    <p class="hero__hello">Travel 🚌</p>
+                    <img src="/assets/images/locago/icon.webp" alt="" width="256" height="256" class="hub-icon">
+                    <h1 class="page-hero__title">LocaGo<span class="hero__dot">.</span></h1>
+                    <p class="page-hero__tagline">Kathmandu bus routes, stops and fares</p>
+                    <div class="hub-answer"><h2>What is LocaGo?</h2><p class="hero__blurb">LocaGo is a Kathmandu Valley public transport guide for commuters and visitors who use public transport in the Kathmandu Valley. It is available for Android and iOS, with a free Android download on Google Play.</p></div>
+                    <div class="hero__cta">
+                    <a href="https://play.google.com/store/apps/details?id=com.local.trial" class="btn btn--primary magnet"><i class="bx bxl-play-store" aria-hidden="true"></i> Play Store</a>
+                    <a href="https://apps.apple.com/us/app/locago-kathmandu-bus-route/id6757672393" class="btn btn--ghost magnet"><i class="bx bxl-apple" aria-hidden="true"></i> App Store</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="tap-wrap hub-preview-wrap">
+                        <button type="button" class="page-hero__img hub-preview" id="hero-photo" aria-label="LocaGo screenshot animation">
+                            <img src="/assets/images/locago/screen-1.webp" alt="LocaGo Kathmandu Valley bus route app preview" width="443" height="960" decoding="async" fetchpriority="high">
+                            <img src="/assets/images/locago/screen-2.webp" alt="LocaGo transit map with a plotted route" width="443" height="960" decoding="async" loading="lazy">
+                        </button>
+                        <span class="tap-hint" aria-hidden="true">👆 tap me</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="section section--tight hub-facts" id="app-facts" aria-labelledby="app-facts-title">
+            <div class="section__head">
+                <h2 class="section__title" id="app-facts-title">App <span class="squiggle">Facts</span></h2>
+                <p class="hub-freshness">Last updated <time datetime="2026-12-22">December 22, 2026</time></p>
+            </div>
+            <div class="shot hub-facts__panel">
+                <table class="hub-facts__table" aria-labelledby="app-facts-title">
+                    <tbody>
+                        <tr><th scope="row">Development</th><td>Sohan Mehta</td></tr>
+                        <tr><th scope="row">Google Play publisher</th><td><a href="https://play.google.com/store/apps/dev?id=5848347421006817188">S2Labs</a></td></tr>
+                        <tr><th scope="row">Category</th><td>Travel</td></tr>
+                        <tr><th scope="row">Platforms</th><td>Android and iOS</td></tr>
+                        <tr><th scope="row">Download price</th><td>Free to download on Google Play</td></tr>
+                        <tr><th scope="row">Store links</th><td><a href="https://play.google.com/store/apps/details?id=com.local.trial">Google Play</a> · <a href="https://apps.apple.com/us/app/locago-kathmandu-bus-route/id6757672393">App Store</a></td></tr>
+                        <tr><th scope="row">Google Play update</th><td>November 5, 2026</td></tr>
+                        <tr><th scope="row">Privacy</th><td>LocaGo can be used without an account. The privacy policy describes the app’s access to data. <a href="https://loca-go-privacy-policy.vercel.app/">Privacy policy</a>.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="section__head reveal">
+                <h2 class="section__title">What's In The <span class="squiggle">Box</span></h2>
+            </div>
+            <div class="feats">
+                <article class="feat reveal" style="--rot:-.5deg">
+                    <span class="feat__icon" style="--c:var(--acc2)" aria-hidden="true">🚌</span>
+                    <h3>Find a route</h3><p>Look up public bus, microbus and tempo routes across the Kathmandu Valley.</p>
+                </article>
+                <article class="feat reveal" style="--rot:.5deg">
+                    <span class="feat__icon" style="--c:var(--acc2)" aria-hidden="true">🚌</span>
+                    <h3>Get stop-by-stop directions</h3><p>See boarding stops, transfers and where to get off.</p>
+                </article>
+                <article class="feat reveal" style="--rot:-.35deg">
+                    <span class="feat__icon" style="--c:var(--acc2)" aria-hidden="true">🚌</span>
+                    <h3>Check fares and nearby places</h3><p>Look up route fare information and find landmarks close to your stops.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="hub-screenshots">
+            <div class="section__head reveal">
+                <h2 class="section__title hub-screenshot-heading" id="hub-screenshots"><span>A Peek <span class="squiggle">Inside</span></span></h2>
+            </div>
+            <div class="hub-gallery reveal">
+                <a href="/assets/images/locago/screen-1.webp" class="shot"><img src="/assets/images/locago/screen-1.webp" alt="LocaGo Kathmandu Valley bus route app preview" width="443" height="960" loading="lazy" decoding="async"></a>
+                  <a href="/assets/images/locago/screen-2.webp" class="shot"><img src="/assets/images/locago/screen-2.webp" alt="LocaGo transit map with a plotted route" width="443" height="960" loading="lazy" decoding="async"></a>
+            </div>
+            
+        </section>
+
+        <section class="section" id="faq">
+            <div class="section__head reveal">
+                <h2 class="section__title">Quick <span class="squiggle">Questions</span></h2>
+            </div>
+            <div class="faq">
+                <details class="faq__item reveal"><summary>Is LocaGo free to download?</summary><p>Yes. The Android version is free to download on google play.</p></details>
+                <details class="faq__item reveal">
+                    <summary>Which places does LocaGo cover?</summary>
+                    <p>LocaGo covers public transport in Kathmandu, Lalitpur and Bhaktapur.</p>
+                </details>
+                <details class="faq__item reveal">
+                    <summary>Can I look up routes offline?</summary>
+                    <p>Download route data in advance to use it offline.</p>
+                </details>
+                <details class="faq__item reveal">
+                    <summary>Where can I download LocaGo?</summary>
+                    <p>LocaGo is available on Google Play for Android and the App Store for iPhone.</p>
+                </details>
+            </div>
+            <p class="hub-privacy"><a href="https://loca-go-privacy-policy.vercel.app/">LocaGo privacy policy</a></p>
+        </section>
+
+        <section class="section section--tight" id="download">
+            <div class="github-note reveal">
+                <span class="github-note__pin" aria-hidden="true">🚌</span>
+                <h2>Get LocaGo on your phone</h2>
+                <div class="dl-buttons hub-categories">
+                    <a href="https://play.google.com/store/apps/details?id=com.local.trial" class="btn btn--primary magnet"><i class="bx bxl-play-store" aria-hidden="true"></i> Play Store</a>
+                    <a href="https://apps.apple.com/us/app/locago-kathmandu-bus-route/id6757672393" class="btn btn--ghost magnet"><i class="bx bxl-apple" aria-hidden="true"></i> App Store</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section hub-related">
+            <div class="section__head reveal">
+                <h2 class="section__title">More to <span class="squiggle">Explore</span></h2>
+            </div>
+            <div class="cards hub-cards">
+                <a href="/nepse-calendar/" class="card tilt reveal hub-card" style="--rot:-.5deg">
+                      <img src="/assets/images/nepse-calendar/icon.webp" alt="" width="256" height="256" class="hub-card__icon" loading="lazy" decoding="async">
+                      <h3>NEPSE Calendar</h3>
+                      <p>Nepal IPO and stock market calendar</p>
+                      <span class="card__links"><span class="chip chip--hot">The full story <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></span></span>
+                  </a>
+                  <a href="/notes-ioe/" class="card tilt reveal hub-card" style="--rot:.5deg">
+                      <img src="/assets/images/notes-ioe/icon.webp" alt="" width="256" height="256" class="hub-card__icon" loading="lazy" decoding="async">
+                      <h3>Notes IOE</h3>
+                      <p>IOE engineering notes and past questions</p>
+                      <span class="card__links"><span class="chip chip--hot">The full story <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></span></span>
+                  </a>
+            </div>
+            <div class="portfolio-bar portfolio-bar--fit reveal">
+                <a class="btn btn--primary magnet" href="/apps/"><i class="bx bx-grid-alt" aria-hidden="true"></i> See all apps</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer" id="contact">
+        <p class="footer__hand">that's LocaGo — thanks for reading 🙏</p>
+        <h2 class="footer__title">Try it. Tell me what breaks.</h2>
+
+        <div class="footer__social">
+            <a href="https://api.whatsapp.com/send/?phone=9813672903&text&type=phone_number&app_absent=0"
+                target="_blank" rel="noopener" class="social-pin social-pin--lg magnet" aria-label="WhatsApp"><i
+                    class='bx bxl-whatsapp'></i></a>
+            <a href="https://www.linkedin.com/in/sohan-mehta-79153123a/" target="_blank" rel="noopener"
+                class="social-pin social-pin--lg magnet" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://github.com/ResonanceHybrid" target="_blank" rel="noopener"
+                class="social-pin social-pin--lg magnet" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+            <a href="https://www.instagram.com/resonance._.hybrid/" target="_blank" rel="noopener"
+                class="social-pin social-pin--lg magnet" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+        </div>
+
+        <p class="footer__copy">© <span id="year">2026</span> Sohan Mehta · built with a small army of AI agents.</p>
+    </footer>
+
+    <!-- toasts -->
+    <div class="toast-zone" id="toast-zone" aria-live="polite"></div>
+
+    <!-- confetti -->
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <script src="/assets/js/main.js?v=4"></script>
+
+</body>
+
+</html>

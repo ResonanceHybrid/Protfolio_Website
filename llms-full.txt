@@ -1,0 +1,1204 @@
+# Sohan Mehta
+
+> Sohan Mehta is a Flutter app developer based in Nepal. He builds and ships personal mobile apps, contributes to client projects at Nomor LLC and helped start Notes IOE with Sandip Pandey.
+
+[Home](https://www.sohanmehta.com.np/) · Last updated December 22, 2026.
+
+## The journey so far
+
+- Started with WordPress sites for clients.
+- Moved into Flutter and shipped Notes IOE and NEPSE Calendar.
+- Worked on deployments and existing apps for All Star EMS.
+- Managed a WordPress store and worked on automation and infrastructure for Meesaa.
+- Builds Flutter apps at Nomor LLC and works on his own apps alongside that role.
+
+## Apps
+
+## Productivity & wellbeing
+
+- [Mornivo](https://www.sohanmehta.com.np/mornivo/) · [Markdown](https://www.sohanmehta.com.np/mornivo/index.md) — Snap a meal or describe it by voice or text. Mornivo estimates calories and macros for your food diary.
+- [Pawse](https://www.sohanmehta.com.np/pawse/) · [Markdown](https://www.sohanmehta.com.np/pawse/index.md) — Set limits on distracting apps and take a short breather with a cat before you open them.
+- [Pomodify](https://www.sohanmehta.com.np/pomodify/) · [Markdown](https://www.sohanmehta.com.np/pomodify/index.md) — Set a focus timer, put on rain sounds or lo-fi, and see how much study time you put in.
+- [Pip](https://www.sohanmehta.com.np/pip/) · [Markdown](https://www.sohanmehta.com.np/pip/index.md) — Scan packaged food to see its nutrition score and look up ingredients and additives in plain language.
+
+## Faith
+
+- [Chat with Jesus](https://www.sohanmehta.com.np/chat-with-jesus/) · [Markdown](https://www.sohanmehta.com.np/chat-with-jesus/index.md) — Swipe through Scripture, read the KJV Bible offline and make time for prayer and reflection.
+
+## Finance & markets
+
+- [NEPSE Calendar](https://www.sohanmehta.com.np/nepse-calendar/) · [Markdown](https://www.sohanmehta.com.np/nepse-calendar/index.md) — Follow Nepal’s IPOs, right shares and upcoming stock market dates in one calendar.
+- [MyJar](https://www.sohanmehta.com.np/myjar/) · [Markdown](https://www.sohanmehta.com.np/myjar/index.md) — Give each savings goal a jar, log what you put away and watch your progress fill up.
+
+## Education
+
+- [Notes IOE](https://www.sohanmehta.com.np/notes-ioe/) · [Markdown](https://www.sohanmehta.com.np/notes-ioe/index.md) — Find engineering notes, syllabuses and past questions for IOE courses in Nepal.
+
+## Travel
+
+- [LocaGo](https://www.sohanmehta.com.np/locago/) · [Markdown](https://www.sohanmehta.com.np/locago/index.md) — Work out where to board, change and get off around Kathmandu, Lalitpur and Bhaktapur.
+
+## Utilities
+
+- [Kuccho Cleaner](https://www.sohanmehta.com.np/kuccho/) · [Markdown](https://www.sohanmehta.com.np/kuccho/index.md) — Swipe through photos, videos and screenshots, then review what you want to delete.
+- [SheetDoc](https://www.sohanmehta.com.np/sheetdoc/) · [Markdown](https://www.sohanmehta.com.np/sheetdoc/index.md) — Open spreadsheets, edit supported documents and convert files on your Android phone.
+- [Food Picker](https://www.sohanmehta.com.np/food-picker/) · [Markdown](https://www.sohanmehta.com.np/food-picker/index.md) — Spin a wheel of meal ideas when nobody can decide what to eat.
+- [Perchies](https://www.sohanmehta.com.np/perchies/) · [Markdown](https://www.sohanmehta.com.np/perchies/index.md) — Let tiny animated pets walk, climb and nap over your Android apps.
+
+## Games
+
+- [Mini Arcade](https://www.sohanmehta.com.np/mini-arcade/) · [Markdown](https://www.sohanmehta.com.np/mini-arcade/index.md) — Pick up a quick arcade, puzzle or timing game, even without Wi-Fi.
+- [Blade Strike](https://www.sohanmehta.com.np/blade-strike/) · [Markdown](https://www.sohanmehta.com.np/blade-strike/index.md) — Time each tap to land a virtual blade in the open part of a spinning target.
+- [In This Town](https://www.sohanmehta.com.np/in-this-town/) · [Markdown](https://www.sohanmehta.com.np/in-this-town/index.md) — Explore a low-poly town, grow crops, drive around and get pulled into odd errands.
+- [Scam Friend](https://www.sohanmehta.com.np/scam-friend/) · [Markdown](https://www.sohanmehta.com.np/scam-friend/index.md) — Play through fictional calls and chaotic shifts in a satirical call-centre simulator.
+
+## Coming soon
+
+- **Finnies** — A tiny fish tank for your home screen. Under development.
+- **Selah** — A verse-by-verse KJV Bible reader with audio and reading plans. Under development.
+
+## Client and team work
+
+- La Casa Decors — WordPress and WooCommerce furniture storefront.
+- Decor Palace — WordPress furniture storefront.
+- Bullhouse Investment, MediHelp, Nomor Patro and Pet Pals — released Flutter team projects Sohan contributed to.
+
+## Skills and field notes
+
+Sohan lists Flutter, Dart, AI agents, Firebase, CI/CD, HTML, CSS, Tailwind CSS, WordPress, BLoC, Shorebird, FlutterFlow, automation, VPS, Clerk, C/C++, Postman, Android, iOS and GitHub in his Skill Pit. His personal projects use Flutter and AI coding agents where they help the work.
+
+## Contact and profiles
+
+- [Sohan Mehta on GitHub](https://github.com/ResonanceHybrid)
+- [About Sohan](https://www.sohanmehta.com.np/about/)
+- [Portfolio contact section](https://www.sohanmehta.com.np/#contact)
+
+---
+
+# Apps by Sohan Mehta
+
+[App directory](https://www.sohanmehta.com.np/apps/) · Last updated December 22, 2026.
+
+## Productivity & wellbeing
+
+- [Mornivo](https://www.sohanmehta.com.np/mornivo/) · [Markdown](https://www.sohanmehta.com.np/mornivo/index.md) — Snap a meal or describe it by voice or text. Mornivo estimates calories and macros for your food diary.
+- [Pawse](https://www.sohanmehta.com.np/pawse/) · [Markdown](https://www.sohanmehta.com.np/pawse/index.md) — Set limits on distracting apps and take a short breather with a cat before you open them.
+- [Pomodify](https://www.sohanmehta.com.np/pomodify/) · [Markdown](https://www.sohanmehta.com.np/pomodify/index.md) — Set a focus timer, put on rain sounds or lo-fi, and see how much study time you put in.
+- [Pip](https://www.sohanmehta.com.np/pip/) · [Markdown](https://www.sohanmehta.com.np/pip/index.md) — Scan packaged food to see its nutrition score and look up ingredients and additives in plain language.
+
+## Faith
+
+- [Chat with Jesus](https://www.sohanmehta.com.np/chat-with-jesus/) · [Markdown](https://www.sohanmehta.com.np/chat-with-jesus/index.md) — Swipe through Scripture, read the KJV Bible offline and make time for prayer and reflection.
+
+## Finance & markets
+
+- [NEPSE Calendar](https://www.sohanmehta.com.np/nepse-calendar/) · [Markdown](https://www.sohanmehta.com.np/nepse-calendar/index.md) — Follow Nepal’s IPOs, right shares and upcoming stock market dates in one calendar.
+- [MyJar](https://www.sohanmehta.com.np/myjar/) · [Markdown](https://www.sohanmehta.com.np/myjar/index.md) — Give each savings goal a jar, log what you put away and watch your progress fill up.
+
+## Education
+
+- [Notes IOE](https://www.sohanmehta.com.np/notes-ioe/) · [Markdown](https://www.sohanmehta.com.np/notes-ioe/index.md) — Find engineering notes, syllabuses and past questions for IOE courses in Nepal.
+
+## Travel
+
+- [LocaGo](https://www.sohanmehta.com.np/locago/) · [Markdown](https://www.sohanmehta.com.np/locago/index.md) — Work out where to board, change and get off around Kathmandu, Lalitpur and Bhaktapur.
+
+## Utilities
+
+- [Kuccho Cleaner](https://www.sohanmehta.com.np/kuccho/) · [Markdown](https://www.sohanmehta.com.np/kuccho/index.md) — Swipe through photos, videos and screenshots, then review what you want to delete.
+- [SheetDoc](https://www.sohanmehta.com.np/sheetdoc/) · [Markdown](https://www.sohanmehta.com.np/sheetdoc/index.md) — Open spreadsheets, edit supported documents and convert files on your Android phone.
+- [Food Picker](https://www.sohanmehta.com.np/food-picker/) · [Markdown](https://www.sohanmehta.com.np/food-picker/index.md) — Spin a wheel of meal ideas when nobody can decide what to eat.
+- [Perchies](https://www.sohanmehta.com.np/perchies/) · [Markdown](https://www.sohanmehta.com.np/perchies/index.md) — Let tiny animated pets walk, climb and nap over your Android apps.
+
+## Games
+
+- [Mini Arcade](https://www.sohanmehta.com.np/mini-arcade/) · [Markdown](https://www.sohanmehta.com.np/mini-arcade/index.md) — Pick up a quick arcade, puzzle or timing game, even without Wi-Fi.
+- [Blade Strike](https://www.sohanmehta.com.np/blade-strike/) · [Markdown](https://www.sohanmehta.com.np/blade-strike/index.md) — Time each tap to land a virtual blade in the open part of a spinning target.
+- [In This Town](https://www.sohanmehta.com.np/in-this-town/) · [Markdown](https://www.sohanmehta.com.np/in-this-town/index.md) — Explore a low-poly town, grow crops, drive around and get pulled into odd errands.
+- [Scam Friend](https://www.sohanmehta.com.np/scam-friend/) · [Markdown](https://www.sohanmehta.com.np/scam-friend/index.md) — Play through fictional calls and chaotic shifts in a satirical call-centre simulator.
+
+## Coming soon
+
+- **Finnies** — A tiny fish tank for your home screen. Under development.
+- **Selah** — A verse-by-verse KJV Bible reader with audio and reading plans. Under development.
+
+---
+
+# About Sohan Mehta
+
+> Sohan Mehta is a Flutter app developer based in Nepal. He builds and ships personal mobile apps, contributes to client projects at Nomor LLC and helped start Notes IOE with Sandip Pandey.
+
+[About page](https://www.sohanmehta.com.np/about/) · Last updated December 22, 2026.
+
+## What does Sohan Mehta build?
+
+I build Flutter apps for Android and iPhone, including Mornivo, Pawse, LocaGo and NEPSE Calendar. I also contribute to team projects at Nomor LLC. The app directory identifies the stores and platforms confirmed for each project.
+
+## How did he get started?
+
+I started with WordPress client sites before moving into Flutter. Notes IOE was one of my first apps. Sandip Pandey and I co-founded it for engineering students in Nepal. I’ve also worked on app deployments for All Star EMS and store operations and automations for Meesaa.
+
+## Where can I find his work?
+
+My code is on GitHub as ResonanceHybrid. The Android apps listed here are distributed through the S2Labs and S2Labs II Google Play publisher profiles. The App Store seller is shown on the relevant app listing.
+
+## Profiles and sources
+
+- [GitHub — ResonanceHybrid](https://github.com/ResonanceHybrid)
+- [S2Labs — Google Play](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- [S2Labs II — Google Play](https://play.google.com/store/apps/dev?id=7942164448079624094)
+- [Notes IOE — About the founders](https://cavestudy.com/about-us/)
+
+---
+
+# Mornivo
+
+> Mornivo is an AI calorie counter for people who want to log meals and track calories or macros. It is available for Android and iOS, with a free Android download on Google Play.
+
+[App page](https://www.sohanmehta.com.np/mornivo/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Productivity & wellbeing
+- Platforms — Android and iOS
+- Price — Free to download on Google Play with in-app purchases
+- Android package — `com.mornivo.app`
+- Latest Google Play update listed on December 22, 2026 — August 7, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.mornivo.app)
+- [App Store](https://apps.apple.com/us/app/mornivo-photo-calorie-counter/id6770176258)
+
+## What can it do?
+
+- **AI meal scanning** — Photo in, numbers out. The AI identifies your food and estimates calories and macros for you.
+- **Voice & text logging** — "Two eggs and toast" works just as well as a photo. Log meals the lazy way — that's the point.
+- **Macros & calories** — Protein, carbs and fats tracked per meal and per day, against the targets you set.
+- **AI meal suggestions** — Out of ideas? The AI suggests meals that fit the calories you've got left for the day.
+- **Exercise & burn** — Log workouts and they count toward your daily balance — eaten vs. burned, one view.
+- **Water reminders** — Gentle nudges to stay on top of hydration, without you having to remember anything.
+- **Weight tracking** — Log your weight and watch the trend, not the noise. Daily fluctuations lie; the curve doesn't.
+- **History & insights** — Every day saved and charted — weekly averages, macro distribution, progress at a glance.
+- **Goal analysis** — Set a goal — lose, maintain, gain — and the app keeps the daily math pointed at it.
+
+Calorie tracking usually goes like this: you eat something, open an app, search a database, scroll past forty kinds of "chicken breast, grilled", give up, and guess. By Thursday you've stopped logging entirely. The tracking was harder than the dieting.
+
+Mornivo flips that. You take a photo of your meal and the AI figures out what's on the plate — calories, protein, carbs and fats, logged in seconds. Not near a camera-friendly moment? Say it or type it ("two eggs and toast") and it logs that too.
+
+Everything else builds on that one habit: daily insights, weekly progress, macro distribution, water reminders, workouts that count toward your day. The app does the counting so you can just eat.
+
+### How does Mornivo work?
+
+- **Snap it (or say it)** — Take a photo of your meal, or log it by voice or text. Ten seconds, tops.
+
+- **AI does the math** — The AI identifies the food and breaks it down — calories, protein, carbs and fats.
+
+- **Watch the insights** — Daily balance, weekly trends, macro charts — the picture builds itself as you log.
+
+## What does the app do with my data?
+
+Meal photos and written or spoken descriptions are processed to estimate nutrition. The policy describes what the service uses and how to request deletion. [Privacy policy](https://mornivo.vercel.app/).
+
+## App screenshots
+
+- [Mornivo meal logging screen](https://www.sohanmehta.com.np/assets/images/mornivo/screen-1.webp)
+- [Mornivo calorie and macro tracking screen](https://www.sohanmehta.com.np/assets/images/mornivo/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Mornivo free?
+
+Yep — free to download on both the Play Store and the App Store.
+
+### How does the AI count calories from a photo?
+
+You take a photo of your meal and the AI identifies what's on the plate, then estimates the calories, protein, carbs and fats for you.
+
+### Do I always need a photo to log a meal?
+
+No — you can also log meals by voice or by typing them out, like "two eggs and toast".
+
+### What else does Mornivo track besides calories?
+
+Water intake with reminders, exercise and calories burned, weight trends, plus daily and weekly history with macro insights.
+
+### What platforms is Mornivo available on?
+
+Both — iOS via the App Store and Android via the Play Store.
+
+## Related apps
+
+- [Pip](https://www.sohanmehta.com.np/pip/)
+- [Pawse](https://www.sohanmehta.com.np/pawse/)
+
+---
+
+# Pawse
+
+> Pawse is a screen time limiter and app blocker with a cat companion for people who want to cut down on distracting apps and doomscrolling. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/pawse/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
+- Category — Productivity & wellbeing
+- Platforms — Android
+- Price — Free to download on Google Play
+- Android package — `com.s2labs.pawse`
+- Latest Google Play update listed on December 22, 2026 — December 22, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.s2labs.pawse)
+
+## What can it do?
+
+- **A pause before you scroll** — Choose the apps that pull you in. Pawse shows a short breathing pause when you open one.
+- **Limits and schedules** — Set daily time or launch limits for individual apps. Schedule blocks for work, study or bedtime.
+- **Focus timer and cat companion** — Start a timed focus session, choose your cat and check your recent screen time.
+
+## What does the app do with my data?
+
+Android usage access lets Pawse track app time and apply limits. Your lists, limits and moods stay on the device. The listing discloses crash and basic usage reporting. [Privacy policy](https://resonancehybrid.github.io/s2labs-privacy/#pawse).
+
+## App screenshots
+
+- [Pawse breathing pause with a cat](https://www.sohanmehta.com.np/assets/images/pawse/screen-1.webp)
+- [Pawse cat companion and screen time dashboard](https://www.sohanmehta.com.np/assets/images/pawse/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Pawse free to download?
+
+Yes. The Android version is free to download on google play.
+
+### Can I keep opening an app after the pause?
+
+The regular pause offers a button to continue. Strict mode hides that button.
+
+### Does Pawse require an account?
+
+You can set up Pawse without signing in. Android usage access powers its screen time features.
+
+### Where can I download Pawse?
+
+Pawse is available on Google Play for Android.
+
+## Related apps
+
+- [Pomodify](https://www.sohanmehta.com.np/pomodify/)
+- [Perchies](https://www.sohanmehta.com.np/perchies/)
+
+---
+
+# Pomodify
+
+> Pomodify is a Pomodoro study timer with background sounds for students and anyone who studies in timed focus sessions. It is available for Android and iOS, with a free Android download on Google Play.
+
+[App page](https://www.sohanmehta.com.np/pomodify/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Productivity & wellbeing
+- Platforms — Android and iOS
+- Price — Free to download on Google Play with in-app purchases
+- Android package — `com.pomodify.study`
+- Latest Google Play update listed on December 22, 2026 — November 1, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.pomodify.study)
+- [App Store](https://apps.apple.com/us/app/pomodify-study-timer-focus/id6816175172)
+
+## What can it do?
+
+- **Flexible Pomodoro timer** — Use a 25-minute focus session and 5-minute break or set your own durations.
+- **Study ambience** — Pick lo-fi, rain or nature sounds and an animated background for your session.
+- **Daily study tracker** — See completed sessions and study streaks as your routine builds.
+
+## What does the app do with my data?
+
+Review the privacy policy for information about study sessions and app data. [Privacy policy](https://pomodify-privacy-policy.vercel.app/).
+
+## App screenshots
+
+- [Pomodify study timer with an illustrated scene](https://www.sohanmehta.com.np/assets/images/pomodify/screen-1.webp)
+- [Pomodify’s illustrated study theme picker](https://www.sohanmehta.com.np/assets/images/pomodify/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Pomodify free to download?
+
+Yes. The Android version is free to download on google play with in-app purchases.
+
+### Can I change the focus and break lengths?
+
+Yes. Pomodify offers custom durations as well as the standard Pomodoro intervals.
+
+### What can I listen to while studying?
+
+Pick from options such as lo-fi beats, rain and nature sounds.
+
+### Where can I download Pomodify?
+
+Pomodify is available on Google Play for Android and the App Store for iPhone.
+
+## Related apps
+
+- [Pawse](https://www.sohanmehta.com.np/pawse/)
+- [Notes IOE](https://www.sohanmehta.com.np/notes-ioe/)
+
+---
+
+# Pip
+
+> Pip is a food barcode scanner and ingredient checker for shoppers who want to understand packaged-food nutrition and ingredient labels. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/pip/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Productivity & wellbeing
+- Platforms — Android
+- Price — Free to download on Google Play with in-app purchases
+- Android package — `com.sohan.pip`
+- Latest Google Play update listed on December 22, 2026 — December 4, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.sohan.pip)
+
+## What can it do?
+
+- **Barcode scan and search** — Scan a package or search for a product by name.
+- **Ingredient breakdown** — See flagged ingredients such as palm oil, seed oils and selected food additives.
+- **Product score** — Review the app’s 0–100 score alongside the product details.
+
+## What does the app do with my data?
+
+The Google Play data safety disclosure lists collection for this app. Read the policy for details about the scanner and app data. [Privacy policy](https://pipscans.vercel.app/).
+
+## App screenshots
+
+- [Pip food scanning home screen](https://www.sohanmehta.com.np/assets/images/pip/screen-1.webp)
+- [Pip product score and ingredient summary](https://www.sohanmehta.com.np/assets/images/pip/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Pip free to download?
+
+Yes. The Android version is free to download on google play with in-app purchases.
+
+### What does the Pip score mean?
+
+It is Pip’s summary of the product’s ingredients and nutrition information. Check the label for the manufacturer’s details.
+
+### When would I use Pip?
+
+Use it at the grocery shelf to look up packaged products and understand what their ingredient labels say.
+
+### Where can I download Pip?
+
+Pip is available on Google Play for Android.
+
+## Related apps
+
+- [Mornivo](https://www.sohanmehta.com.np/mornivo/)
+- [Food Picker](https://www.sohanmehta.com.np/food-picker/)
+
+---
+
+# Chat with Jesus
+
+> Chat with Jesus is a Bible reading and prayer app with Scripture-inspired AI chat for people who want to read the King James Version, pray and reflect. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/chat-with-jesus/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Faith
+- Platforms — Android
+- Price — Free to download on Google Play with in-app purchases
+- Android package — `com.jesuschat.app`
+- Latest Google Play update listed on December 22, 2026 — December 19, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.jesuschat.app)
+
+## What can it do?
+
+- **A feed of Bible verses** — Swipe through passages and reflections, then save or share the ones you want to revisit.
+- **Offline KJV Bible** — Read by book and chapter, search verses and keep favorites in one place.
+- **AI chat and prayer journal** — Ask a question and receive a Scripture-inspired AI response, or write and revisit your prayers.
+
+## What does the app do with my data?
+
+Journal entries and saved verses are stored on the device. The AI chat processes the text you send to generate a response. [Privacy policy](https://jesus-chat.vercel.app/).
+
+## App screenshots
+
+- [Bible verse displayed in the Chat with Jesus feed](https://www.sohanmehta.com.np/assets/images/chat-with-jesus/screen-1.webp)
+- [AI conversation in the Chat with Jesus app](https://www.sohanmehta.com.np/assets/images/chat-with-jesus/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Chat with Jesus free to download?
+
+Yes. The Android version is free to download on google play with in-app purchases.
+
+### What generates the chat replies?
+
+AI generates responses inspired by Scripture and the teachings of Jesus.
+
+### Can I read Scripture offline?
+
+Yes. The King James Version reader works offline.
+
+### Where can I download Chat with Jesus?
+
+Chat with Jesus is available on Google Play for Android.
+
+## Related apps
+
+- [Pawse](https://www.sohanmehta.com.np/pawse/)
+- [Pomodify](https://www.sohanmehta.com.np/pomodify/)
+
+---
+
+# NEPSE Calendar
+
+> NEPSE Calendar is a calendar for Nepal Stock Exchange events for people following Nepal’s public share offerings and stock market calendar. It is available for Android and iOS, with a free Android download on Google Play.
+
+[App page](https://www.sohanmehta.com.np/nepse-calendar/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Finance & markets
+- Platforms — Android and iOS
+- Price — Free to download on Google Play and contains ads
+- Android package — `com.nepse.calendar`
+- Latest Google Play update listed on December 22, 2026 — September 27, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.nepse.calendar)
+- [App Store](https://apps.apple.com/us/app/nepse-calendar/id6746501702)
+
+## What can it do?
+
+- **Public offering calendar** — View upcoming and active IPOs, FPOs and right share issues.
+- **Market events** — Keep an eye on promoter unlocks, AGM and SGM dates and the issue pipeline.
+- **Opening and closing dates** — Turn on notifications for key subscription events.
+
+## What does the app do with my data?
+
+The Google Play data safety section explains the data the app may share. The app’s policy gives more detail. [Privacy policy](https://nepse-calendar-privacy-policy.vercel.app/).
+
+## App screenshots
+
+- [NEPSE Calendar app screen showing Nepal stock market events](https://www.sohanmehta.com.np/assets/images/nepse-calendar/screen-1.webp)
+- [NEPSE Calendar app screen showing issue information](https://www.sohanmehta.com.np/assets/images/nepse-calendar/screen-2.webp)
+
+## Frequently asked questions
+
+### Is NEPSE Calendar free to download?
+
+Yes. The Android version is free to download on google play and contains ads.
+
+### What market does it cover?
+
+NEPSE Calendar focuses on the Nepal Stock Exchange and Nepal’s public offerings.
+
+### Can I buy shares in the app?
+
+Use NEPSE Calendar to check dates and issue details. Apply through your usual share application service or broker.
+
+### Where can I download NEPSE Calendar?
+
+NEPSE Calendar is available on Google Play for Android and the App Store for iPhone.
+
+## Related apps
+
+- [MyJar](https://www.sohanmehta.com.np/myjar/)
+- [LocaGo](https://www.sohanmehta.com.np/locago/)
+
+---
+
+# MyJar
+
+> MyJar is a savings goal tracker with virtual jars for people saving toward one or more spending or emergency goals. It is available for Android and iOS, with a free Android download on Google Play.
+
+[App page](https://www.sohanmehta.com.np/myjar/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Finance & markets
+- Platforms — Android and iOS
+- Price — Free to download on Google Play with in-app purchases
+- Android package — `com.myjar.app`
+- Latest Google Play update listed on December 22, 2026 — December 18, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.myjar.app)
+- [App Store](https://apps.apple.com/us/app/savings-goal-tracker-myjar/id6798715604)
+
+## What can it do?
+
+- **A jar for each goal** — Name a goal and choose its target, currency and optional deadline.
+- **A saving plan** — Add a deadline to see suggested weekly and monthly amounts.
+- **Progress you can see** — Record deposits and withdrawals and see how far you have left to go.
+
+## What does the app do with my data?
+
+The Play listing discloses data collection. See the policy for savings entries, account data and deletion options. [Privacy policy](https://my-jar-mu.vercel.app/privacy.html).
+
+## App screenshots
+
+- [MyJar savings goal tracker preview](https://www.sohanmehta.com.np/assets/images/myjar/screen-1.webp)
+- [MyJar savings jar progress preview](https://www.sohanmehta.com.np/assets/images/myjar/screen-2.webp)
+
+## Frequently asked questions
+
+### Is MyJar free to download?
+
+Yes. The Android version is free to download on google play with in-app purchases.
+
+### Do I move real money into the app?
+
+MyJar records your savings progress. You add entries for money you saved or took out.
+
+### Can I track multiple goals?
+
+Yes. Create a different jar for each goal, such as a trip or an emergency fund.
+
+### Where can I download MyJar?
+
+MyJar is available on Google Play for Android and the App Store for iPhone.
+
+## Related apps
+
+- [NEPSE Calendar](https://www.sohanmehta.com.np/nepse-calendar/)
+- [Pawse](https://www.sohanmehta.com.np/pawse/)
+
+---
+
+# Notes IOE
+
+> Notes IOE is an engineering study app for students in Nepal’s Institute of Engineering network. It is available for Android and iOS, with a free Android download on Google Play.
+
+[App page](https://www.sohanmehta.com.np/notes-ioe/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta and Sandip Pandey
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Education
+- Platforms — Android and iOS
+- Price — Free to download on Google Play and contains ads
+- Android package — `com.notesioe.notesioe`
+- Latest Google Play update listed on December 22, 2026 — June 11, 2025
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.notesioe.notesioe)
+- [App Store](https://apps.apple.com/us/app/notes-ioe/id6745201500)
+
+## What can it do?
+
+- **Browse by semester** — Find notes and course material by semester and subject.
+- **Revise with past questions** — Use old questions and course syllabuses to guide exam preparation.
+- **Save PDFs for later** — Download available PDFs for offline study and follow IOE notices in the app.
+
+## What does the app do with my data?
+
+The Play listing includes a publisher-provided data safety disclosure. See CaveStudy’s policy for details on its services. [Privacy policy](https://cavestudy.com/privacy-policy/).
+
+## App screenshots
+
+- [Notes IOE engineering study resources preview](https://www.sohanmehta.com.np/assets/images/notes-ioe/screen-1.webp)
+- [Notes IOE past-question collection](https://www.sohanmehta.com.np/assets/images/notes-ioe/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Notes IOE free to download?
+
+Yes. The Android version is free to download on google play and contains ads.
+
+### Who is Notes IOE for?
+
+It is an independent study resource for engineering students in the Institute of Engineering network in Nepal.
+
+### Can I study without an internet connection?
+
+Save available PDFs while online and open them later when you are offline.
+
+### Where can I download Notes IOE?
+
+Notes IOE is available on Google Play for Android and the App Store for iPhone.
+
+## Related apps
+
+- [Pomodify](https://www.sohanmehta.com.np/pomodify/)
+- [SheetDoc](https://www.sohanmehta.com.np/sheetdoc/)
+
+---
+
+# LocaGo
+
+> LocaGo is a Kathmandu Valley public transport guide for commuters and visitors who use public transport in the Kathmandu Valley. It is available for Android and iOS, with a free Android download on Google Play.
+
+[App page](https://www.sohanmehta.com.np/locago/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Travel
+- Platforms — Android and iOS
+- Price — Free to download on Google Play
+- Android package — `com.local.trial`
+- Latest Google Play update listed on December 22, 2026 — November 5, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.local.trial)
+- [App Store](https://apps.apple.com/us/app/locago-kathmandu-bus-route/id6757672393)
+
+## What can it do?
+
+- **Find a route** — Look up public bus, microbus and tempo routes across the Kathmandu Valley.
+- **Get stop-by-stop directions** — See boarding stops, transfers and where to get off.
+- **Check fares and nearby places** — Look up route fare information and find landmarks close to your stops.
+
+## What does the app do with my data?
+
+LocaGo can be used without an account. The privacy policy describes the app’s access to data. [Privacy policy](https://loca-go-privacy-policy.vercel.app/).
+
+## App screenshots
+
+- [LocaGo Kathmandu Valley bus route app preview](https://www.sohanmehta.com.np/assets/images/locago/screen-1.webp)
+- [LocaGo transit map with a plotted route](https://www.sohanmehta.com.np/assets/images/locago/screen-2.webp)
+
+## Frequently asked questions
+
+### Is LocaGo free to download?
+
+Yes. The Android version is free to download on google play.
+
+### Which places does LocaGo cover?
+
+LocaGo covers public transport in Kathmandu, Lalitpur and Bhaktapur.
+
+### Can I look up routes offline?
+
+Download route data in advance to use it offline.
+
+### Where can I download LocaGo?
+
+LocaGo is available on Google Play for Android and the App Store for iPhone.
+
+## Related apps
+
+- [NEPSE Calendar](https://www.sohanmehta.com.np/nepse-calendar/)
+- [Notes IOE](https://www.sohanmehta.com.np/notes-ioe/)
+
+---
+
+# Kuccho Cleaner
+
+> Kuccho Cleaner is an offline photo and storage cleaner for people who want to clear space on their phones by reviewing local media. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/kuccho/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
+- Category — Utilities
+- Platforms — Android
+- Price — Free to download on Google Play
+- Android package — `com.s2labs.kuccho`
+- Latest Google Play update listed on December 22, 2026 — December 10, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.s2labs.kuccho)
+
+## What can it do?
+
+- **Swipe to sort** — Keep a file or queue it for removal with a swipe. Undo your last choice if you change your mind.
+- **Start with one category** — Review photos, videos, screenshots, large files, audio or downloads.
+- **Review before deleting** — Check the queued items in a grid and confirm what you want to remove.
+
+## What does the app do with my data?
+
+Reviewing media and confirming deletions happen on the Android device. The cleanup workflow does not upload your files. [Privacy policy](https://resonancehybrid.github.io/s2labs-privacy/#kuccho).
+
+## App screenshots
+
+- [Kuccho Cleaner photo swipe review](https://www.sohanmehta.com.np/assets/images/kuccho/screen-1.webp)
+- [Kuccho Cleaner review and confirm screen](https://www.sohanmehta.com.np/assets/images/kuccho/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Kuccho Cleaner free to download?
+
+Yes. The Android version is free to download on google play.
+
+### Does a swipe delete a photo immediately?
+
+A swipe queues the file for removal. You review your selections before confirming.
+
+### Do my files need to upload?
+
+The cleanup workflow runs locally on your Android device.
+
+### Where can I download Kuccho Cleaner?
+
+Kuccho Cleaner is available on Google Play for Android.
+
+## Related apps
+
+- [SheetDoc](https://www.sohanmehta.com.np/sheetdoc/)
+- [Pawse](https://www.sohanmehta.com.np/pawse/)
+
+---
+
+# SheetDoc
+
+> SheetDoc is an offline document reader and editor for people who need to read or edit everyday files on their phone. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/sheetdoc/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
+- Category — Utilities
+- Platforms — Android
+- Price — Free to download on Google Play
+- Android package — `com.s2labs.sheetdoc`
+- Latest Google Play update listed on December 22, 2026 — December 10, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.s2labs.sheetdoc)
+
+## What can it do?
+
+- **Spreadsheet and CSV editor** — Open workbook tabs, sort or filter rows, and edit cell values.
+- **PDF and DOCX tools** — Read PDFs with zoom and page navigation. Open and edit supported DOCX content.
+- **Offline file conversion** — Convert XLSX and CSV in either direction, export supported files to PDF or format JSON.
+
+## What does the app do with my data?
+
+Supported files are opened, edited and converted on the Android device. The document workflow does not upload files. [Privacy policy](https://resonancehybrid.github.io/s2labs-privacy/#sheetdoc).
+
+## App screenshots
+
+- [SheetDoc spreadsheet viewer with a workbook open](https://www.sohanmehta.com.np/assets/images/sheetdoc/screen-1.webp)
+- [SheetDoc PDF reader with a document open](https://www.sohanmehta.com.np/assets/images/sheetdoc/screen-2.webp)
+
+## Frequently asked questions
+
+### Is SheetDoc free to download?
+
+Yes. The Android version is free to download on google play.
+
+### Can I edit a spreadsheet offline?
+
+Yes. Supported spreadsheet editing runs on your device.
+
+### Which formats can I open?
+
+SheetDoc supports XLSX, CSV, TSV, PDF, DOCX, JSON, Markdown and plain text. Available tools depend on the format.
+
+### Where can I download SheetDoc?
+
+SheetDoc is available on Google Play for Android.
+
+## Related apps
+
+- [Kuccho Cleaner](https://www.sohanmehta.com.np/kuccho/)
+- [Notes IOE](https://www.sohanmehta.com.np/notes-ioe/)
+
+---
+
+# Food Picker
+
+> Food Picker is a random meal picker for people who want help choosing what to eat. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/food-picker/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Utilities
+- Platforms — Android
+- Price — Free to download on Google Play with in-app purchases and ads
+- Android package — `com.foodspin.app`
+- Latest Google Play update listed on December 22, 2026 — October 17, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.foodspin.app)
+
+## What can it do?
+
+- **Spin to choose a meal** — Give the wheel a spin and see what it lands on.
+- **Pick a category** — Start with a preset list such as fast food, Asian food or desserts.
+- **Make your own wheel** — Add your favorite dishes or restaurants for the next group decision.
+
+## What does the app do with my data?
+
+The Play listing discloses data collection. See the policy for details about app usage and ads. [Privacy policy](https://food-spin-privacy-policy.vercel.app/).
+
+## App screenshots
+
+- [Food Picker app with meal ideas](https://www.sohanmehta.com.np/assets/images/food-picker/screen-1.webp)
+- [Food Picker random meal wheel app preview](https://www.sohanmehta.com.np/assets/images/food-picker/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Food Picker free to download?
+
+Yes. The Android version is free to download on google play with in-app purchases and ads.
+
+### Can I put my own meals on the wheel?
+
+Yes. Make a custom list using your own dishes or places.
+
+### Do I have to make a list first?
+
+No. Choose a preset category and spin right away.
+
+### Where can I download Food Picker?
+
+Food Picker is available on Google Play for Android.
+
+## Related apps
+
+- [Pip](https://www.sohanmehta.com.np/pip/)
+- [Mornivo](https://www.sohanmehta.com.np/mornivo/)
+
+---
+
+# Perchies
+
+> Perchies is a virtual screen pet app for people who want animated pets to keep them company on their phone. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/perchies/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Utilities
+- Platforms — Android
+- Price — Free to download on Google Play
+- Android package — `com.perchies.pets`
+- Latest Google Play update listed on December 22, 2026 — October 1, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.perchies.pets)
+
+## What can it do?
+
+- **Pets in float mode** — Let your companions roam the screen while you use other apps.
+- **Pick your companions** — Choose which pets to let out and call them home when you are done.
+- **Play with your pets** — Drag a pet to a new spot or fling it across the screen and see how it reacts.
+
+## What does the app do with my data?
+
+Android overlay permission displays pets above other apps. See the policy for data collection details. [Privacy policy](https://perchies.vercel.app/privacy.html).
+
+## App screenshots
+
+- [Perchies store screenshot showing virtual screen pets](https://www.sohanmehta.com.np/assets/images/perchies/screen-1.webp)
+- [Perchies store screenshot demonstrating animated companions](https://www.sohanmehta.com.np/assets/images/perchies/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Perchies free to download?
+
+Yes. The Android version is free to download on google play.
+
+### Do the pets stay inside Perchies?
+
+Float mode lets them appear over other apps after you allow Android overlay access.
+
+### Can I clear the screen when I need to?
+
+Yes. Call your pets home to stop them roaming.
+
+### Where can I download Perchies?
+
+Perchies is available on Google Play for Android.
+
+## Related apps
+
+- [Pawse](https://www.sohanmehta.com.np/pawse/)
+- [Mini Arcade](https://www.sohanmehta.com.np/mini-arcade/)
+
+---
+
+# Mini Arcade
+
+> Mini Arcade is a collection of 100 quick games for people who want short arcade and puzzle games they can play offline. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/mini-arcade/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
+- Category — Games
+- Platforms — Android
+- Price — Free to download on Google Play
+- Android package — `com.sohan.minigames`
+- Latest Google Play update listed on December 22, 2026 — October 17, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.sohan.minigames)
+
+## What can it do?
+
+- **Six kinds of games** — Play arcade, timing, brain, puzzle, strategy and chill games.
+- **Quick rounds** — Try a short reflex challenge, solve a puzzle or work on a high score.
+- **Play offline** — The game collection works without an internet connection.
+
+## What does the app do with my data?
+
+The games work offline without an account. Read the privacy policy for the full terms. [Privacy policy](https://minigames-lyart-delta.vercel.app).
+
+## App screenshots
+
+- [Mini Arcade game selection screen](https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-1.webp)
+- [Color Lie timing challenge in Mini Arcade](https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Mini Arcade free to download?
+
+Yes. The Android version is free to download on google play.
+
+### How many games are in Mini Arcade?
+
+The current Play listing describes a collection of 100 games.
+
+### Do I need an account to play?
+
+You can play the offline games without signing in.
+
+### Where can I download Mini Arcade?
+
+Mini Arcade is available on Google Play for Android.
+
+## Related apps
+
+- [Blade Strike](https://www.sohanmehta.com.np/blade-strike/)
+- [Perchies](https://www.sohanmehta.com.np/perchies/)
+
+---
+
+# Blade Strike
+
+> Blade Strike is a spinning target timing game for players who enjoy short reflex and timing challenges. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/blade-strike/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
+- Category — Games
+- Platforms — Android
+- Price — Free to download on Google Play and contains ads
+- Android package — `com.bladestrike.game`
+- Latest Google Play update listed on December 22, 2026 — July 24, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.bladestrike.game)
+
+## What can it do?
+
+- **One-tap throws** — Tap to launch your blade toward the target.
+- **Changing targets** — Watch for shifts in speed and direction before you throw.
+- **Short stages** — Get every blade onto the target without hitting one that is already there.
+
+## What does the app do with my data?
+
+The Play listing discloses data collection. Read the policy for details about game and advertising data. [Privacy policy](https://blade-strike.vercel.app/privacy.html).
+
+## App screenshots
+
+- [Blade Strike arcade gameplay with a rotating target](https://www.sohanmehta.com.np/assets/images/blade-strike/screen-1.webp)
+- [Blade Strike arcade leaderboard](https://www.sohanmehta.com.np/assets/images/blade-strike/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Blade Strike free to download?
+
+Yes. The Android version is free to download on google play and contains ads.
+
+### How do I finish a stage?
+
+Land all your blades on the target with room between throws.
+
+### Does the target always turn the same way?
+
+Speed, rhythm and direction change as stages progress.
+
+### Where can I download Blade Strike?
+
+Blade Strike is available on Google Play for Android.
+
+## Related apps
+
+- [Mini Arcade](https://www.sohanmehta.com.np/mini-arcade/)
+- [In This Town](https://www.sohanmehta.com.np/in-this-town/)
+
+---
+
+# In This Town
+
+> In This Town is an open-world town adventure for players who like exploring a town, farming or playing mini games. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/in-this-town/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Project team, including Sohan Mehta
+- Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
+- Category — Games
+- Platforms — Android
+- Price — Free to download on Google Play and contains ads
+- Android package — `com.bloko.blokotown`
+- Latest Google Play update listed on December 22, 2026 — December 22, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.bloko.blokotown)
+
+## What can it do?
+
+- **Explore at your own pace** — Visit parks, shops and neighborhoods or pick up a mission from a local character.
+- **Farm and drive** — Plant crops, collect coins and travel around town in vehicles.
+- **Mini games and surprises** — Follow comic errands and look out for a ghost after dark.
+
+## What does the app do with my data?
+
+The Play listing discloses data collection and provides a way to request deletion. See the game policy for details. [Privacy policy](https://blokotown-game.web.app/privacy.html).
+
+## App screenshots
+
+- [In This Town open-world game screenshot](https://www.sohanmehta.com.np/assets/images/in-this-town/screen-1.webp)
+- [In This Town screenshot of gameplay around the town](https://www.sohanmehta.com.np/assets/images/in-this-town/screen-2.webp)
+
+## Frequently asked questions
+
+### Is In This Town free to download?
+
+Yes. The Android version is free to download on google play and contains ads.
+
+### Who do you play as?
+
+You play as Max, a resident whose ordinary errands tend to turn into adventures.
+
+### Can I explore between missions?
+
+Yes. You can roam the town and discover places between missions.
+
+### Where can I download In This Town?
+
+In This Town is available on Google Play for Android.
+
+### Who worked on In This Town?
+
+In This Town is a team game that I contributed to. The Google Play listing is published by S2Labs II.
+
+## Related apps
+
+- [Mini Arcade](https://www.sohanmehta.com.np/mini-arcade/)
+- [Scam Friend](https://www.sohanmehta.com.np/scam-friend/)
+
+---
+
+# Scam Friend
+
+> Scam Friend is an offline comedy call-centre game for players who enjoy satirical simulations with scripted characters. It runs on Android and is free to download from Google Play.
+
+[App page](https://www.sohanmehta.com.np/scam-friend/) · Last updated December 22, 2026.
+
+## App facts
+
+- Development — Sohan Mehta
+- Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
+- Category — Games
+- Platforms — Android
+- Price — Free to download on Google Play
+- Android package — `com.s2labs.callgame`
+- Latest Google Play update listed on December 22, 2026 — November 9, 2026
+
+## Where can I download it?
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.s2labs.callgame)
+
+## What can it do?
+
+- **Fictional callers** — Listen to voiced characters and choose dialogue in scripted scenes.
+- **Three game modes** — Play through a career, take calls in endless mode or try rush mode.
+- **In-game upgrades** — Earn fictional currency to unlock operators and customize your call-centre setup.
+
+## What does the app do with my data?
+
+The game’s calls are scripted. Google Play has a data safety disclosure and links to the publisher’s policy. [Privacy policy](https://call-center-seven-psi.vercel.app/).
+
+## App screenshots
+
+- [Scam Friend fictional call-centre simulation preview](https://www.sohanmehta.com.np/assets/images/scam-friend/screen-1.webp)
+- [Scam Friend comedy game screenshot](https://www.sohanmehta.com.np/assets/images/scam-friend/screen-2.webp)
+
+## Frequently asked questions
+
+### Is Scam Friend free to download?
+
+Yes. The Android version is free to download on google play.
+
+### Do the calls connect to real people?
+
+Every call is a scripted scene with fictional characters.
+
+### Can I play without internet access?
+
+Yes. The core simulation plays offline.
+
+### Where can I download Scam Friend?
+
+Scam Friend is available on Google Play for Android.
+
+## Related apps
+
+- [In This Town](https://www.sohanmehta.com.np/in-this-town/)
+- [Mini Arcade](https://www.sohanmehta.com.np/mini-arcade/)
