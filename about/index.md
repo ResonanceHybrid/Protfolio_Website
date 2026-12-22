@@ -22,3 +22,10 @@ My code is on GitHub as ResonanceHybrid. The Android apps listed here are distri
 - [S2Labs — Google Play](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - [S2Labs II — Google Play](https://play.google.com/store/apps/dev?id=7942164448079624094)
 - [Notes IOE — About the founders](https://cavestudy.com/about-us/)
+
+## Contact
+
+- [Email Sohan](mailto:sososhan404@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/sohan-mehta-79153123a/)
+- [GitHub](https://github.com/ResonanceHybrid)
+- [Instagram](https://www.instagram.com/resonance._.hybrid/)

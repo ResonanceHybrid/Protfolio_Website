@@ -32,6 +32,8 @@ Supported files are opened, edited and converted on the Android device. The docu
 
 - [SheetDoc spreadsheet viewer with a workbook open](https://www.sohanmehta.com.np/assets/images/sheetdoc/screen-1.webp)
 - [SheetDoc PDF reader with a document open](https://www.sohanmehta.com.np/assets/images/sheetdoc/screen-2.webp)
+- [SheetDoc preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/sheetdoc/screen-3.webp)
+- [SheetDoc preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/sheetdoc/screen-4.webp)
 
 ## Frequently asked questions
 

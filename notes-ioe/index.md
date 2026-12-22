@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Sohan Mehta and Sandip Pandey
+- Downloads — 1K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - Category — Education
 - Platforms — Android and iOS
@@ -33,6 +34,8 @@ The Play listing includes a publisher-provided data safety disclosure. See CaveS
 
 - [Notes IOE engineering study resources preview](https://www.sohanmehta.com.np/assets/images/notes-ioe/screen-1.webp)
 - [Notes IOE past-question collection](https://www.sohanmehta.com.np/assets/images/notes-ioe/screen-2.webp)
+- [Notes IOE preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/notes-ioe/screen-3.webp)
+- [Notes IOE preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/notes-ioe/screen-4.webp)
 
 ## Frequently asked questions
 

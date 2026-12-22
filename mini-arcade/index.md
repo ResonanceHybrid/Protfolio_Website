@@ -32,6 +32,8 @@ The games work offline without an account. Read the privacy policy for the full 
 
 - [Mini Arcade game selection screen](https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-1.webp)
 - [Color Lie timing challenge in Mini Arcade](https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-2.webp)
+- [Mini Arcade preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-3.webp)
+- [Mini Arcade preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-4.webp)
 
 ## Frequently asked questions
 

@@ -2,7 +2,6 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>document.documentElement.classList.add('js');</script>
@@ -53,7 +52,9 @@
             "image": "https://www.sohanmehta.com.np/assets/images/mini-arcade/icon.webp",
             "screenshot": [
                 "https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-1.webp",
-                "https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-2.webp"
+                "https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-2.webp",
+                "https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-3.webp",
+                "https://www.sohanmehta.com.np/assets/images/mini-arcade/screen-4.webp"
             ],
             "featureList": [
                 "Six kinds of games",
@@ -162,7 +163,7 @@
         href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Space+Grotesk:wght@400;500;600&family=Caveat:wght@600;700&display=swap"
         rel="stylesheet">
 
-    <link rel="stylesheet" href="/assets/css/style.css?v=5">
+    <link rel="stylesheet" href="/assets/css/style.css?v=9">
     <link href='https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 
 
@@ -188,14 +189,81 @@
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__list">
                     <li><a href="/" class="nav__link">Home</a></li>
-                    <li><a href="/apps/" class="nav__link">Apps</a></li>
-                    <li><a href="#features" class="nav__link active">Features</a></li>
-                    <li><a href="#download" class="nav__link">Download</a></li>
-                    <li><a href="/#contact" class="nav__link nav__link--resume">Say hi</a></li>
+                    <li><a href="/#work" class="nav__link">Work</a></li>
+                    <li class="hub-nav-apps">
+                        <a href="/apps/" class="nav__link hub-nav-link">Apps <span class="hub-nav-badge" aria-hidden="true">24</span></a>
+                        <button class="hub-nav-toggle" type="button" aria-label="App categories" aria-controls="app-categories-menu" aria-expanded="false" hidden>▾</button>
+                        <div class="hub-nav-menu" id="app-categories-menu" hidden>
+                            <div class="hub-nav-panel">
+                        <div class="hub-nav-group">
+                            <h2><a href="/apps/#focus-wellbeing">Productivity &amp; wellbeing</a></h2>
+                            <ul>
+                                <li><a href="/mornivo/"><img src="/assets/images/mornivo/icon.webp" alt="" width="28" height="28" loading="lazy"> Mornivo</a></li>
+                                <li><a href="/pawse/"><img src="/assets/images/pawse/icon.webp" alt="" width="28" height="28" loading="lazy"> Pawse</a></li>
+                                <li><a href="/pomodify/"><img src="/assets/images/pomodify/icon.webp" alt="" width="28" height="28" loading="lazy"> Pomodify</a></li>
+                                <li><a href="/pip/"><img src="/assets/images/pip/icon.webp" alt="" width="28" height="28" loading="lazy"> Pip</a></li>
+                            </ul>
+                        </div>
+                        <div class="hub-nav-group">
+                            <h2><a href="/apps/#faith">Faith</a></h2>
+                            <ul>
+                                <li><a href="/chat-with-jesus/"><img src="/assets/images/chat-with-jesus/icon.webp" alt="" width="28" height="28" loading="lazy"> Chat with Jesus</a></li>
+                                <li><a href="/scroll-the-bible/"><img src="/assets/images/scroll-the-bible/icon.webp" alt="" width="28" height="28" loading="lazy"> Scroll the Bible</a></li>
+                            </ul>
+                        </div>
+                        <div class="hub-nav-group">
+                            <h2><a href="/apps/#finance">Finance &amp; markets</a></h2>
+                            <ul>
+                                <li><a href="/nepse-calendar/"><img src="/assets/images/nepse-calendar/icon.webp" alt="" width="28" height="28" loading="lazy"> NEPSE Calendar</a></li>
+                                <li><a href="/myjar/"><img src="/assets/images/myjar/icon.webp" alt="" width="28" height="28" loading="lazy"> MyJar</a></li>
+                                <li><a href="/bullhouse/"><img src="/assets/images/bullhouse/icon.webp" alt="" width="28" height="28" loading="lazy"> Bullhouse Investment</a></li>
+                            </ul>
+                        </div>
+                        <div class="hub-nav-group">
+                            <h2><a href="/apps/#education">Education</a></h2>
+                            <ul>
+                                <li><a href="/notes-ioe/"><img src="/assets/images/notes-ioe/icon.webp" alt="" width="28" height="28" loading="lazy"> Notes IOE</a></li>
+                            </ul>
+                        </div>
+                        <div class="hub-nav-group">
+                            <h2><a href="/apps/#travel">Travel</a></h2>
+                            <ul>
+                                <li><a href="/locago/"><img src="/assets/images/locago/icon.webp" alt="" width="28" height="28" loading="lazy"> LocaGo</a></li>
+                            </ul>
+                        </div>
+                        <div class="hub-nav-group">
+                            <h2><a href="/apps/#utilities">Utilities</a></h2>
+                            <ul>
+                                <li><a href="/kuccho/"><img src="/assets/images/kuccho/icon.webp" alt="" width="28" height="28" loading="lazy"> Kuccho Cleaner</a></li>
+                                <li><a href="/sheetdoc/"><img src="/assets/images/sheetdoc/icon.webp" alt="" width="28" height="28" loading="lazy"> SheetDoc</a></li>
+                                <li><a href="/food-picker/"><img src="/assets/images/food-picker/icon.webp" alt="" width="28" height="28" loading="lazy"> Food Picker</a></li>
+                                <li><a href="/perchies/"><img src="/assets/images/perchies/icon.webp" alt="" width="28" height="28" loading="lazy"> Perchies</a></li>
+                                <li><a href="/mochi-battery/"><img src="/assets/images/mochi-battery/icon.webp" alt="" width="28" height="28" loading="lazy"> Mochi Battery</a></li>
+                            </ul>
+                        </div>
+                        <div class="hub-nav-group">
+                            <h2><a href="/apps/#games">Games</a></h2>
+                            <ul>
+                                <li><a href="/mini-arcade/"><img src="/assets/images/mini-arcade/icon.webp" alt="" width="28" height="28" loading="lazy"> Mini Arcade</a></li>
+                                <li><a href="/blade-strike/"><img src="/assets/images/blade-strike/icon.webp" alt="" width="28" height="28" loading="lazy"> Blade Strike</a></li>
+                                <li><a href="/in-this-town/"><img src="/assets/images/in-this-town/icon.webp" alt="" width="28" height="28" loading="lazy"> In This Town</a></li>
+                                <li><a href="/scam-friend/"><img src="/assets/images/scam-friend/icon.webp" alt="" width="28" height="28" loading="lazy"> Scam Friend</a></li>
+                                <li><a href="/mineskin/"><img src="/assets/images/mineskin/icon.webp" alt="" width="28" height="28" loading="lazy"> MineSkin</a></li>
+                                <li><a href="/merge-cats/"><img src="/assets/images/merge-cats/icon.webp" alt="" width="28" height="28" loading="lazy"> Merge Cats</a></li>
+                                <li><a href="/watermelon-merge/"><img src="/assets/images/watermelon-merge/icon.webp" alt="" width="28" height="28" loading="lazy"> Watermelon Merge</a></li>
+                                <li><a href="/indian-bike-reference/"><img src="/assets/images/indian-bike-reference/icon.webp" alt="" width="28" height="28" loading="lazy"> Indian Bike Driving 3D Cheats</a></li>
+                            </ul>
+                        </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="/#skills" class="nav__link">Skills</a></li>
+                    <li><a href="mailto:sososhan404@gmail.com" class="nav__link nav__link--resume">Say hi</a></li>
                 </ul>
             </div>
 
             <div class="nav__actions">
+                <noscript><a class="nav__link hub-nav-fallback" href="/apps/">Apps</a></noscript>
                 <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
                     <span class="theme-toggle__icon">🌞</span>
                 </button>
@@ -232,7 +300,7 @@
                     <p class="page-hero__tagline">100 offline mini games</p>
                     <div class="hub-answer"><h2>What is Mini Arcade?</h2><p class="hero__blurb">Mini Arcade is a collection of 100 quick games for people who want short arcade and puzzle games they can play offline. It runs on Android and is free to download from Google Play.</p></div>
                     <div class="hero__cta">
-                    <a href="https://play.google.com/store/apps/details?id=com.sohan.minigames" class="btn btn--primary magnet"><i class="bx bxl-play-store" aria-hidden="true"></i> Play Store</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.sohan.minigames" class="btn btn--primary magnet" target="_blank" rel="noopener"><i class="bx bxl-play-store" aria-hidden="true"></i> Play Store</a>
                     </div>
                 </div>
                 <div class="hero__visual">
@@ -257,13 +325,13 @@
                 <table class="hub-facts__table" aria-labelledby="app-facts-title">
                     <tbody>
                         <tr><th scope="row">Development</th><td>Sohan Mehta</td></tr>
-                        <tr><th scope="row">Google Play publisher</th><td><a href="https://play.google.com/store/apps/dev?id=7942164448079624094">S2Labs II</a></td></tr>
+                        <tr><th scope="row">Google Play publisher</th><td><a href="https://play.google.com/store/apps/dev?id=7942164448079624094" target="_blank" rel="noopener">S2Labs II</a></td></tr>
                         <tr><th scope="row">Category</th><td>Games</td></tr>
                         <tr><th scope="row">Platforms</th><td>Android</td></tr>
                         <tr><th scope="row">Download price</th><td>Free to download on Google Play</td></tr>
-                        <tr><th scope="row">Store links</th><td><a href="https://play.google.com/store/apps/details?id=com.sohan.minigames">Google Play</a></td></tr>
+                        <tr><th scope="row">Store links</th><td><a href="https://play.google.com/store/apps/details?id=com.sohan.minigames" target="_blank" rel="noopener">Google Play</a></td></tr>
                         <tr><th scope="row">Google Play update</th><td>October 17, 2026</td></tr>
-                        <tr><th scope="row">Privacy</th><td>The games work offline without an account. Read the privacy policy for the full terms. <a href="https://minigames-lyart-delta.vercel.app">Privacy policy</a>.</td></tr>
+                        <tr><th scope="row">Privacy</th><td>The games work offline without an account. Read the privacy policy for the full terms. <a href="https://minigames-lyart-delta.vercel.app" target="_blank" rel="noopener">Privacy policy</a>.</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -290,14 +358,22 @@
         </section>
 
         <section class="section" aria-labelledby="hub-screenshots">
-            <div class="section__head reveal">
-                <h2 class="section__title hub-screenshot-heading" id="hub-screenshots"><span>A Peek <span class="squiggle">Inside</span></span></h2>
+            <div class="section__head">
+                <h2 class="section__title" id="hub-screenshots">A Peek <span class="squiggle">Inside</span></h2>
+                <p class="section__sub">Swipe through the screenshots or select one to zoom.</p>
             </div>
-            <div class="hub-gallery reveal">
-                <a href="/assets/images/mini-arcade/screen-1.webp" class="shot"><img src="/assets/images/mini-arcade/screen-1.webp" alt="Mini Arcade game selection screen" width="485" height="1050" loading="lazy" decoding="async"></a>
-                  <a href="/assets/images/mini-arcade/screen-2.webp" class="shot"><img src="/assets/images/mini-arcade/screen-2.webp" alt="Color Lie timing challenge in Mini Arcade" width="485" height="1050" loading="lazy" decoding="async"></a>
+            <div class="hub-gallery" data-gallery data-carousel>
+                <div class="hub-gallery__controls hub-carousel__controls" data-carousel-controls hidden>
+                    <button class="chip" type="button" data-slide-previous aria-label="Previous screenshots">←</button>
+                    <button class="chip" type="button" data-slide-next aria-label="Next screenshots">→</button>
+                </div>
+                <ul class="hub-gallery__track hub-carousel__track" data-carousel-track tabindex="0" aria-label="Mini Arcade screenshots">
+                    <li><a href="/assets/images/mini-arcade/screen-1.webp" class="shot"><img src="/assets/images/mini-arcade/screen-1.webp" alt="Mini Arcade game selection screen" width="485" height="1050" loading="lazy" decoding="async"></a></li>
+                    <li><a href="/assets/images/mini-arcade/screen-2.webp" class="shot"><img src="/assets/images/mini-arcade/screen-2.webp" alt="Color Lie timing challenge in Mini Arcade" width="485" height="1050" loading="lazy" decoding="async"></a></li>
+                    <li><a href="/assets/images/mini-arcade/screen-3.webp" class="shot"><img src="/assets/images/mini-arcade/screen-3.webp" alt="Mini Arcade preview from Google Play, screenshot 3" width="540" height="960" loading="lazy" decoding="async"></a></li>
+                    <li><a href="/assets/images/mini-arcade/screen-4.webp" class="shot"><img src="/assets/images/mini-arcade/screen-4.webp" alt="Mini Arcade preview from Google Play, screenshot 4" width="540" height="960" loading="lazy" decoding="async"></a></li>
+                </ul>
             </div>
-            
         </section>
 
         <section class="section" id="faq">
@@ -319,7 +395,7 @@
                     <p>Mini Arcade is available on Google Play for Android.</p>
                 </details>
             </div>
-            <p class="hub-privacy"><a href="https://minigames-lyart-delta.vercel.app">Mini Arcade privacy policy</a></p>
+            <p class="hub-privacy"><a href="https://minigames-lyart-delta.vercel.app" target="_blank" rel="noopener">Mini Arcade privacy policy</a></p>
         </section>
 
         <section class="section section--tight" id="download">
@@ -327,7 +403,7 @@
                 <span class="github-note__pin" aria-hidden="true">🕹️</span>
                 <h2>Get Mini Arcade on your phone</h2>
                 <div class="dl-buttons hub-categories">
-                    <a href="https://play.google.com/store/apps/details?id=com.sohan.minigames" class="btn btn--primary magnet"><i class="bx bxl-play-store" aria-hidden="true"></i> Play Store</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.sohan.minigames" class="btn btn--primary magnet" target="_blank" rel="noopener"><i class="bx bxl-play-store" aria-hidden="true"></i> Play Store</a>
                 </div>
             </div>
         </section>
@@ -338,13 +414,13 @@
             </div>
             <div class="cards hub-cards">
                 <a href="/blade-strike/" class="card tilt reveal hub-card" style="--rot:-.5deg">
-                      <img src="/assets/images/blade-strike/icon.webp" alt="" width="256" height="256" class="hub-card__icon" loading="lazy" decoding="async">
+                      <span class="card__img"><img src="/assets/images/blade-strike/feature.webp" alt="" width="1024" height="500" loading="lazy" decoding="async"></span>
                       <h3>Blade Strike</h3>
                       <p>Spinning target toss game</p>
                       <span class="card__links"><span class="chip chip--hot">The full story <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></span></span>
                   </a>
                   <a href="/perchies/" class="card tilt reveal hub-card" style="--rot:.5deg">
-                      <img src="/assets/images/perchies/icon.webp" alt="" width="256" height="256" class="hub-card__icon" loading="lazy" decoding="async">
+                      <span class="card__img"><img src="/assets/images/perchies/feature.webp" alt="" width="1024" height="500" loading="lazy" decoding="async"></span>
                       <h3>Perchies</h3>
                       <p>Virtual pets that walk on your screen</p>
                       <span class="card__links"><span class="chip chip--hot">The full story <i class="bx bx-right-arrow-alt" aria-hidden="true"></i></span></span>
@@ -362,9 +438,7 @@
         <h2 class="footer__title">Try it. Tell me what breaks.</h2>
 
         <div class="footer__social">
-            <a href="https://api.whatsapp.com/send/?phone=9813672903&text&type=phone_number&app_absent=0"
-                target="_blank" rel="noopener" class="social-pin social-pin--lg magnet" aria-label="WhatsApp"><i
-                    class='bx bxl-whatsapp'></i></a>
+            <a href="mailto:sososhan404@gmail.com" class="social-pin social-pin--lg magnet" aria-label="Email"><i class="bx bx-envelope" aria-hidden="true"></i></a>
             <a href="https://www.linkedin.com/in/sohan-mehta-79153123a/" target="_blank" rel="noopener"
                 class="social-pin social-pin--lg magnet" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
             <a href="https://github.com/ResonanceHybrid" target="_blank" rel="noopener"
@@ -373,6 +447,7 @@
                 class="social-pin social-pin--lg magnet" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
         </div>
 
+        <nav class="hub-footer-links" aria-label="Footer"><a href="/">Home</a> · <a href="/#work">Work</a> · <a href="/apps/">Apps</a> · <a href="/#skills">Skills</a> · <a href="mailto:sososhan404@gmail.com">Say hi</a></nav>
         <p class="footer__copy">© <span id="year">2026</span> Sohan Mehta · built with a small army of AI agents.</p>
     </footer>
 
@@ -382,7 +457,7 @@
     <!-- confetti -->
     <canvas id="confetti-canvas" aria-hidden="true"></canvas>
 
-    <script src="/assets/js/main.js?v=4"></script>
+    <script src="/assets/js/main.js?v=8"></script>
 
 </body>
 

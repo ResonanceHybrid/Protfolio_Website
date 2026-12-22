@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Project team, including Sohan Mehta
+- Downloads — 1K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
 - Category — Games
 - Platforms — Android
@@ -32,6 +33,7 @@ The Play listing discloses data collection and provides a way to request deletio
 
 - [In This Town open-world game screenshot](https://www.sohanmehta.com.np/assets/images/in-this-town/screen-1.webp)
 - [In This Town screenshot of gameplay around the town](https://www.sohanmehta.com.np/assets/images/in-this-town/screen-2.webp)
+- [In This Town preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/in-this-town/screen-3.webp)
 
 ## Frequently asked questions
 

@@ -32,6 +32,8 @@ Android overlay permission displays pets above other apps. See the policy for da
 
 - [Perchies store screenshot showing virtual screen pets](https://www.sohanmehta.com.np/assets/images/perchies/screen-1.webp)
 - [Perchies store screenshot demonstrating animated companions](https://www.sohanmehta.com.np/assets/images/perchies/screen-2.webp)
+- [Perchies preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/perchies/screen-3.webp)
+- [Perchies preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/perchies/screen-4.webp)
 
 ## Frequently asked questions
 

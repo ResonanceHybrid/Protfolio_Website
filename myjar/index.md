@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Sohan Mehta
+- Downloads — 1K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - Category — Finance & markets
 - Platforms — Android and iOS
@@ -33,6 +34,8 @@ The Play listing discloses data collection. See the policy for savings entries, 
 
 - [MyJar savings goal tracker preview](https://www.sohanmehta.com.np/assets/images/myjar/screen-1.webp)
 - [MyJar savings jar progress preview](https://www.sohanmehta.com.np/assets/images/myjar/screen-2.webp)
+- [MyJar preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/myjar/screen-3.webp)
+- [MyJar preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/myjar/screen-4.webp)
 
 ## Frequently asked questions
 

@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Sohan Mehta
+- Downloads — 1K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - Category — Faith
 - Platforms — Android
@@ -32,6 +33,8 @@ Journal entries and saved verses are stored on the device. The AI chat processes
 
 - [Bible verse displayed in the Chat with Jesus feed](https://www.sohanmehta.com.np/assets/images/chat-with-jesus/screen-1.webp)
 - [AI conversation in the Chat with Jesus app](https://www.sohanmehta.com.np/assets/images/chat-with-jesus/screen-2.webp)
+- [Chat with Jesus preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/chat-with-jesus/screen-3.webp)
+- [Chat with Jesus preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/chat-with-jesus/screen-4.webp)
 
 ## Frequently asked questions
 

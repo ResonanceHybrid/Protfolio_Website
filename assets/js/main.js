@@ -859,3 +859,197 @@
     })();
 
 })();
+
+(function () {
+    const group = document.querySelector('.hub-nav-apps');
+    if (!group) return;
+
+    const button = group.querySelector('.hub-nav-toggle');
+    const menu = group.querySelector('.hub-nav-menu');
+    const desktop = window.matchMedia('(min-width: 821px)');
+    let closeTimer;
+
+    function show(open) {
+        window.clearTimeout(closeTimer);
+        menu.hidden = !open;
+        button.setAttribute('aria-expanded', String(open));
+    }
+
+    button.hidden = false;
+
+    button.addEventListener('click', () => show(menu.hidden));
+
+    group.addEventListener('pointerenter', event => {
+        if (desktop.matches && event.pointerType === 'mouse') show(true);
+    });
+
+    group.addEventListener('pointerleave', event => {
+        if (event.pointerType !== 'mouse' || group.contains(document.activeElement)) return;
+        closeTimer = window.setTimeout(() => show(false), 150);
+    });
+
+    group.addEventListener('focusout', event => {
+        if (!group.contains(event.relatedTarget)) show(false);
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key !== 'Escape' || menu.hidden) return;
+        const hadMenuFocus = menu.contains(document.activeElement);
+        show(false);
+        if (hadMenuFocus) button.focus();
+    });
+
+    document.addEventListener('pointerdown', event => {
+        if (!group.contains(event.target)) show(false);
+    });
+
+    window.addEventListener('resize', () => {
+        if (!desktop.matches) show(false);
+    }, { passive: true });
+})();
+
+(function () {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    document.querySelectorAll('[data-carousel]').forEach(carousel => {
+        const track = carousel.querySelector('[data-carousel-track]');
+        const controls = carousel.querySelector('[data-carousel-controls]');
+        const previous = controls.querySelector('[data-slide-previous]');
+        const next = controls.querySelector('[data-slide-next]');
+        const delay = Number(carousel.dataset.autoplay);
+        let timer;
+        let inView = !delay;
+        let hovered = false;
+        let touching = false;
+
+        function end() {
+            return Math.max(0, track.scrollWidth - track.clientWidth);
+        }
+
+        function updateControls() {
+            const hasRoom = end() > 2;
+            controls.hidden = !hasRoom;
+            previous.disabled = !hasRoom || (!delay && track.scrollLeft < 2);
+            next.disabled = !hasRoom || (!delay && track.scrollLeft >= end() - 2);
+        }
+
+        function move(direction) {
+            const [first, second] = track.children;
+            const max = end();
+            if (!second || max < 2) return;
+
+            const step = second.offsetLeft - first.offsetLeft;
+            let start = track.scrollLeft;
+            // Endless loop: move the fully hidden item to the other end.
+            if (delay && direction > 0 && start + step > max + 1 && start >= step - 1) {
+                start -= step;
+                track.append(first);
+                track.scrollTo({ left: start, behavior: 'instant' });
+            } else if (delay && direction < 0 && start < step - 1 && max - start >= step - 1) {
+                start += step;
+                track.prepend(track.lastElementChild);
+                track.scrollTo({ left: start, behavior: 'instant' });
+            }
+            // Too few items to loop: rewind from the edge.
+            const atEdge = direction > 0 ? start >= max - 2 : start < 2;
+            const left = delay && atEdge ? (direction > 0 ? 0 : max) : start + direction * step;
+            track.scrollTo({ left, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+        }
+
+        function schedule() {
+            window.clearTimeout(timer);
+            const focused = carousel.contains(document.activeElement);
+            if (!delay || !inView || document.hidden || hovered || touching || focused || reducedMotion.matches || end() < 2) return;
+            timer = window.setTimeout(() => {
+                move(1);
+                schedule();
+            }, delay);
+        }
+
+        previous.addEventListener('click', () => move(-1));
+        next.addEventListener('click', () => move(1));
+        track.addEventListener('scroll', updateControls, { passive: true });
+        window.addEventListener('resize', () => {
+            updateControls();
+            schedule();
+        }, { passive: true });
+        updateControls();
+
+        if (delay) {
+            carousel.addEventListener('pointerenter', event => {
+                if (event.pointerType !== 'touch') hovered = true;
+                schedule();
+            });
+            carousel.addEventListener('pointerleave', () => {
+                hovered = false;
+                schedule();
+            });
+            track.addEventListener('pointerdown', event => {
+                if (event.pointerType === 'mouse') return;
+                touching = true;
+                schedule();
+            });
+            ['pointerup', 'pointercancel'].forEach(type => document.addEventListener(type, () => {
+                if (!touching) return;
+                touching = false;
+                schedule();
+            }));
+            carousel.addEventListener('focusin', schedule);
+            carousel.addEventListener('focusout', () => window.requestAnimationFrame(schedule));
+            document.addEventListener('visibilitychange', schedule);
+            if (reducedMotion.addEventListener) reducedMotion.addEventListener('change', schedule);
+            if (typeof IntersectionObserver === 'function') {
+                const observer = new IntersectionObserver(([entry]) => {
+                    inView = entry.isIntersecting;
+                    schedule();
+                });
+                observer.observe(carousel);
+            } else {
+                inView = true;
+                schedule();
+            }
+        }
+    });
+
+    const gallery = document.querySelector('.hub-gallery[data-gallery]');
+    if (gallery) {
+        const track = gallery.querySelector('[data-carousel-track]');
+        if (typeof HTMLDialogElement === 'function' && typeof HTMLDialogElement.prototype.showModal === 'function') {
+            const lightbox = document.createElement('dialog');
+            const close = document.createElement('button');
+            const image = document.createElement('img');
+            const caption = document.createElement('p');
+            let lastLink;
+
+            lightbox.className = 'hub-lightbox';
+            lightbox.setAttribute('aria-label', 'App screenshot');
+            close.className = 'btn btn--small hub-lightbox__close';
+            close.type = 'button';
+            close.textContent = 'Close';
+            caption.setAttribute('aria-hidden', 'true');
+            lightbox.append(close, image, caption);
+            document.body.append(lightbox);
+
+            track.addEventListener('click', event => {
+                const link = event.target.closest('a');
+                if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                lastLink = link;
+                const preview = link.querySelector('img');
+                image.src = link.href;
+                image.alt = preview.alt;
+                caption.textContent = preview.alt;
+                lightbox.showModal();
+                close.focus();
+            });
+
+            close.addEventListener('click', () => lightbox.close());
+            lightbox.addEventListener('click', event => {
+                if (event.target === lightbox) lightbox.close();
+            });
+            lightbox.addEventListener('close', () => {
+                if (lastLink) lastLink.focus();
+            });
+        }
+    }
+})();

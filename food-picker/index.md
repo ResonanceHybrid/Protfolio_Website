@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Sohan Mehta
+- Downloads — 5K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - Category — Utilities
 - Platforms — Android
@@ -32,6 +33,8 @@ The Play listing discloses data collection. See the policy for details about app
 
 - [Food Picker app with meal ideas](https://www.sohanmehta.com.np/assets/images/food-picker/screen-1.webp)
 - [Food Picker random meal wheel app preview](https://www.sohanmehta.com.np/assets/images/food-picker/screen-2.webp)
+- [Food Picker preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/food-picker/screen-3.webp)
+- [Food Picker preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/food-picker/screen-4.webp)
 
 ## Frequently asked questions
 

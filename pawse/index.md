@@ -32,6 +32,8 @@ Android usage access lets Pawse track app time and apply limits. Your lists, lim
 
 - [Pawse breathing pause with a cat](https://www.sohanmehta.com.np/assets/images/pawse/screen-1.webp)
 - [Pawse cat companion and screen time dashboard](https://www.sohanmehta.com.np/assets/images/pawse/screen-2.webp)
+- [Pawse preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/pawse/screen-3.webp)
+- [Pawse preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/pawse/screen-4.webp)
 
 ## Frequently asked questions
 

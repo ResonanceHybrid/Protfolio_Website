@@ -32,6 +32,8 @@ The Play listing discloses data collection. Read the policy for details about ga
 
 - [Blade Strike arcade gameplay with a rotating target](https://www.sohanmehta.com.np/assets/images/blade-strike/screen-1.webp)
 - [Blade Strike arcade leaderboard](https://www.sohanmehta.com.np/assets/images/blade-strike/screen-2.webp)
+- [Blade Strike preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/blade-strike/screen-3.webp)
+- [Blade Strike preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/blade-strike/screen-4.webp)
 
 ## Frequently asked questions
 

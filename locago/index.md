@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Sohan Mehta
+- Downloads — 1K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - Category — Travel
 - Platforms — Android and iOS
@@ -33,6 +34,8 @@ LocaGo can be used without an account. The privacy policy describes the app’s 
 
 - [LocaGo Kathmandu Valley bus route app preview](https://www.sohanmehta.com.np/assets/images/locago/screen-1.webp)
 - [LocaGo transit map with a plotted route](https://www.sohanmehta.com.np/assets/images/locago/screen-2.webp)
+- [LocaGo preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/locago/screen-3.webp)
+- [LocaGo preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/locago/screen-4.webp)
 
 ## Frequently asked questions
 

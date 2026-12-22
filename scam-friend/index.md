@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Sohan Mehta
+- Downloads — 1K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs II](https://play.google.com/store/apps/dev?id=7942164448079624094)
 - Category — Games
 - Platforms — Android
@@ -32,6 +33,8 @@ The game’s calls are scripted. Google Play has a data safety disclosure and li
 
 - [Scam Friend fictional call-centre simulation preview](https://www.sohanmehta.com.np/assets/images/scam-friend/screen-1.webp)
 - [Scam Friend comedy game screenshot](https://www.sohanmehta.com.np/assets/images/scam-friend/screen-2.webp)
+- [Scam Friend preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/scam-friend/screen-3.webp)
+- [Scam Friend preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/scam-friend/screen-4.webp)
 
 ## Frequently asked questions
 

@@ -53,6 +53,8 @@ Meal photos and written or spoken descriptions are processed to estimate nutriti
 
 - [Mornivo meal logging screen](https://www.sohanmehta.com.np/assets/images/mornivo/screen-1.webp)
 - [Mornivo calorie and macro tracking screen](https://www.sohanmehta.com.np/assets/images/mornivo/screen-2.webp)
+- [Mornivo preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/mornivo/screen-3.webp)
+- [Mornivo preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/mornivo/screen-4.webp)
 
 ## Frequently asked questions
 

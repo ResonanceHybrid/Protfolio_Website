@@ -7,6 +7,7 @@
 ## App facts
 
 - Development — Sohan Mehta
+- Downloads — 5K+ on Google Play (checked 2026-12-22)
 - Google Play publisher — [S2Labs](https://play.google.com/store/apps/dev?id=5848347421006817188)
 - Category — Productivity & wellbeing
 - Platforms — Android and iOS
@@ -33,6 +34,8 @@ Review the privacy policy for information about study sessions and app data. [Pr
 
 - [Pomodify study timer with an illustrated scene](https://www.sohanmehta.com.np/assets/images/pomodify/screen-1.webp)
 - [Pomodify’s illustrated study theme picker](https://www.sohanmehta.com.np/assets/images/pomodify/screen-2.webp)
+- [Pomodify preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/pomodify/screen-3.webp)
+- [Pomodify preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/pomodify/screen-4.webp)
 
 ## Frequently asked questions
 

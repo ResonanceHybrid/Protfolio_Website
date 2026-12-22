@@ -32,6 +32,8 @@ The Google Play data safety disclosure lists collection for this app. Read the p
 
 - [Pip food scanning home screen](https://www.sohanmehta.com.np/assets/images/pip/screen-1.webp)
 - [Pip product score and ingredient summary](https://www.sohanmehta.com.np/assets/images/pip/screen-2.webp)
+- [Pip preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/pip/screen-3.webp)
+- [Pip preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/pip/screen-4.webp)
 
 ## Frequently asked questions
 

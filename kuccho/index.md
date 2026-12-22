@@ -32,6 +32,8 @@ Reviewing media and confirming deletions happen on the Android device. The clean
 
 - [Kuccho Cleaner photo swipe review](https://www.sohanmehta.com.np/assets/images/kuccho/screen-1.webp)
 - [Kuccho Cleaner review and confirm screen](https://www.sohanmehta.com.np/assets/images/kuccho/screen-2.webp)
+- [Kuccho Cleaner preview from Google Play, screenshot 3](https://www.sohanmehta.com.np/assets/images/kuccho/screen-3.webp)
+- [Kuccho Cleaner preview from Google Play, screenshot 4](https://www.sohanmehta.com.np/assets/images/kuccho/screen-4.webp)
 
 ## Frequently asked questions
 
