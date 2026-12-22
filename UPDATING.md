@@ -40,3 +40,6 @@ Cards use `cards cards--compact`: banner, name, one-line pitch, one chip row. Th
 ## Refresh stats
 
 Open each public Play listing and read the download bucket and any star rating with its review count. Update the table in APPS.md, the `chip--stat` badges (app cards, the app page, its `index.md`, `llms-full.txt`). Badge only at 1K+, never round up. Add `aggregateRating` to the MobileApplication JSON-LD only when Play shows a rating with a count.
+
+## Cache busting
+After changing assets/css/style.css or assets/js/main.js, bump the `?v=` value on every page (e.g. `?v=YYYYMMDDx`) so visitors get the new file immediately.
